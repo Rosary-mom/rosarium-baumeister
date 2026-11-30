@@ -37,11 +37,12 @@ const VIEWS = {
     note: "Wasserspiegel auf Geländehöhe dargestellt, der Einschnitt der Läufe ist nicht modelliert. Bäume und Sträucher sind zu Beginn ausgeblendet, damit der Mäander im Park sichtbar ist; sie lassen sich zuschalten."
   },
   burg: {
-    src: BASE + "alfter-v4-B-alte-burg-web-draco.glb",
-    alt: "KI-Vision der Alten Burg (Hangmotte) bei Alfter bei Bonn, Variante B: Ringwall mit Graben, Rosarium-Ring ohne Wald, Burggraben-Einstau. Palisade, Turm und Gebäude sind Annahmen.",
+    src: BASE + "alfter-v5-B-alte-burg-salomonsiegel-web-draco.glb",
+    alt: "KI-Vision der Alten Burg (Hangmotte) bei Alfter bei Bonn, Variante B: Ringwall mit Graben, Rosarium-Ring ohne Wald, Burggraben-Einstau und zuschaltbares Salomonsiegel-Labyrinth. Palisade, Turm und Gebäude sind Annahmen.",
     groups: [
       { titel: "OPTION", kind: "opt", items: [
-        { nodes: ["OPTION_Burggraben_Einstau_neu"], label: "Burggraben: Einstau (neu) **", on: true } ] },
+        { nodes: ["OPTION_Burggraben_Einstau_neu"], label: "Burggraben: Einstau (neu) **", on: true },
+        { nodes: ["OPTION_Salomonsiegel_Labyrinth"], label: "Salomonsiegel-Labyrinth (neu) **", on: false } ] },
       { titel: "ANNAHME", kind: "ann", items: [
         { nodes: ["ANNAHME_palisade_wallkrone"], label: "Palisade auf der Wallkrone", ann: true, on: true },
         { nodes: ["ANNAHME_turm"], label: "Turm", ann: true, on: true },
@@ -58,7 +59,32 @@ const VIEWS = {
       { n: "Burggraben-Detail", o: "125deg 58deg 105m", t: "80m 1m -60m" },
       { n: "Draufsicht", o: "0deg 8deg 260m", t: "70m 0m -66m" }
     ],
-    note: "Variante B: Wald im Ring entfernt, voller Rosarium-Ring. Palisade, Turm und Gebäude sind Annahmen (die Anlage ist als frühmittelalterlich eingestuft). Der Schutz des Kulturerbes vor Verlust (Denkmalschutz und UNESCO-Kulturerbe-Kriterien) stützt das Vorhaben."
+    note: "Variante B: Wald im Ring entfernt, voller Rosarium-Ring. Palisade, Turm und Gebäude sind Annahmen (die Anlage ist als frühmittelalterlich eingestuft). Der Schutz des Kulturerbes vor Verlust (Denkmalschutz und UNESCO-Kulturerbe-Kriterien) stützt das Vorhaben. Das Salomonsiegel-Labyrinth (neu) lässt sich unter OPTION zuschalten."
+  },
+  labyrinth: {
+    src: BASE + "alfter-v5-B-alte-burg-salomonsiegel-web-draco.glb",
+    alt: "KI-Vision des Salomonsiegel-Labyrinths (neu) um die Hangmotte Alte Burg bei Alfter bei Bonn: 11 Umgänge nach dem Chartres-Prinzip, Steinrinne vom Burggraben-Einstau. Eigene Anlage, Maße angenommen, kein Aufmaß.",
+    groups: [
+      { titel: "OPTION", kind: "opt", items: [
+        { nodes: ["OPTION_Salomonsiegel_Labyrinth"], label: "Salomonsiegel-Labyrinth (neu) **", on: true },
+        { nodes: ["OPTION_Burggraben_Einstau_neu"], label: "Burggraben: Einstau (neu) **", on: true } ] },
+      { titel: "ANNAHME", kind: "ann", items: [
+        { nodes: ["ANNAHME_palisade_wallkrone"], label: "Palisade auf der Wallkrone", ann: true, on: true },
+        { nodes: ["ANNAHME_turm"], label: "Turm", ann: true, on: true },
+        { nodes: ["ANNAHME_mahlhaus_markierung_muendliche_ueberlieferung"], label: "Mahlhaus-Markierung (Überlieferung Uwe, nicht belegt)", ann: true, on: true },
+        { nodes: ["ANNAHME_mahlstein"], label: "Mahlstein, symbolisch", ann: true, on: true },
+        { nodes: ["ANNAHME_rosarium_rosenbuesche_ausserhalb_denkmal"], label: "Rosarium-Ring mit Rosenbüschen (Variante B) *", ann: true, on: true } ] },
+      { titel: "Gelände und Wald", items: [
+        { nodes: ["wald_dom1_abgeleitet_Ringbaeume_entfernt"], label: "Wald (DOM1, Ringbäume entfernt) *", on: false },
+        { nodes: ["hoehenlinien_1m"], label: "Höhenlinien 1 m", on: false },
+        { nodes: ["hoehenlinien_5m"], label: "Höhenlinien 5 m", on: false } ] }
+    ],
+    presets: [
+      { n: "Draufsicht", o: "20deg 8deg 240m", t: "66m 2m -68m" },
+      { n: "Schräg", o: "150deg 50deg 220m", t: "66m 1m -68m" },
+      { n: "Steinrinne / Kaskade", o: "200deg 62deg 80m", t: "54m -3m -24m" }
+    ],
+    note: "Eigene Anlage nach Chartres-Prinzip (11 Umgänge, 4 Quadranten, Rosette, Lunationen) mit Steinrinne vom Burggraben-Einstau. Kein Abbild von Chartres oder des Bonner Labyrinthbrunnens. Wald ist zu Beginn ausgeblendet. Der Schutz des Kulturerbes vor Verlust (Denkmalschutz und UNESCO-Kulturerbe-Kriterien) stützt das Vorhaben."
   }
 };
 
@@ -161,5 +187,5 @@ function show(key) {
 mv.addEventListener("load", () => { status.hidden = true; applyVisibility(); mv.dataset.loaded = current; });
 mv.addEventListener("error", () => { status.hidden = false; status.textContent = "Das 3D-Modell konnte nicht geladen werden. Es gibt die Bilder weiter unten."; });
 tabs.forEach(t => t.addEventListener("click", () => show(t.dataset.view)));
-const start = location.hash === "#burg" ? "burg" : "park";
+const start = (location.hash === "#burg") ? "burg" : (location.hash === "#labyrinth" || location.hash === "#salomonsiegel" ? "labyrinth" : "park");
 show(start);
