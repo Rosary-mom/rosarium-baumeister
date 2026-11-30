@@ -27,9 +27,11 @@
   <div class="artifact-row"><button type="button" class="btn-artifact" data-lightbox="../assets/img/orte/alfter-bei-bonn/ansicht-maeander.jpg" data-caption="KI-Vision · Park mit Mäander (v4)">🖼 Park mit Mäander</button>
 <button type="button" class="btn-artifact" data-lightbox="../assets/img/orte/alfter-bei-bonn/ansicht-alte-burg-B.jpg" data-caption="KI-Vision · Alte Burg, Variante B (v4)">🖼 Alte Burg B</button>
 <button type="button" class="btn-artifact" data-lightbox="../assets/img/orte/alfter-bei-bonn/karte-altlaeufe.jpg" data-caption="Kandidaten früherer Wasserläufe (v4)">🖼 Karte alte Wasserläufe</button>
+<button type="button" class="btn-artifact" data-lightbox="../assets/img/orte/alfter-bei-bonn/entwurf-siegel-parkvariante.jpg" data-caption="Salomonsiegel – Entwurf (ältere Park-Variante)">🖼 Salomonsiegel – Entwurf</button>
+<button type="button" class="btn-artifact" data-lightbox="../assets/img/orte/alfter-bei-bonn/plan-v5-labyrinth-draufsicht.jpg" data-caption="Salomonsiegel-Labyrinth – neu, Plan">🖼 Salomonsiegel-Labyrinth – neu</button>
 </div>
   <ul class="anker-nav" aria-label="Abschnitte">
-    <li><a href="#drei-d">3D-Ansicht</a></li><li><a href="#kennzahlen">Kennzahlen</a></li><li><a href="#altlaeufe">Alte Wasserläufe</a></li><li><a href="#geschichte">Geschichte und Überlieferung</a></li><li><a href="#quellen">Quellen und Lizenzen</a></li>
+    <li><a href="#drei-d">3D-Ansicht</a></li><li><a href="#salomonsiegel">Salomonsiegel</a></li><li><a href="#kennzahlen">Kennzahlen</a></li><li><a href="#altlaeufe">Alte Wasserläufe</a></li><li><a href="#geschichte">Geschichte und Überlieferung</a></li><li><a href="#quellen">Quellen und Lizenzen</a></li>
   </ul>
   <p class="ki-hinweis"><strong>KI-Vision, Maße angenommen, kein Aufmaß, keine Bauvorlage.</strong> Gelände, Luftbild und Gebäude stammen aus amtlichen Open-Data-Quellen (Geobasis NRW), alles Entworfene (Mäander, Beete, Palisade, Turm) ist eine Annahme. Der Schlosspark ist Privatbesitz.</p>
   <section>
@@ -40,11 +42,12 @@
 
   <section id="drei-d">
     <h2>Alfter bei Bonn – 3D, Variante B (KI-Vision)</h2>
-    <p class="ki-hinweis"><strong>KI-Vision, Maße angenommen, kein Aufmaß.</strong> Zwei Ansichten: der Schlosspark mit dem zuschaltbaren Mäanderlauf (Knoten <code>OPTION_Maeander</code>) und die Alte Burg mit dem zuschaltbaren Burggraben (<code>OPTION_Burggraben_Einstau_neu</code>) und den ANNAHME-Knoten. Mit den Schaltern unter dem Modell blenden Sie einzelne Knoten ein und aus.</p>
+    <p class="ki-hinweis"><strong>KI-Vision, Maße angenommen, kein Aufmaß.</strong> Drei Ansichten: der Schlosspark mit dem zuschaltbaren Mäanderlauf (Knoten <code>OPTION_Maeander</code>), die Alte Burg mit dem zuschaltbaren Burggraben (<code>OPTION_Burggraben_Einstau_neu</code>) und den ANNAHME-Knoten, und das <strong>Salomonsiegel-Labyrinth – neu</strong> (Knoten <code>OPTION_Salomonsiegel_Labyrinth</code>). Die ältere Siegel-Variante steht darunter als <strong>Salomonsiegel – Entwurf</strong>. Mit den Schaltern unter dem Modell blenden Sie einzelne Knoten ein und aus.</p>
     <div class="model-stage">
       <div class="view-tabs" role="tablist" aria-label="3D-Ansicht wählen">
         <button type="button" role="tab" data-view="park" aria-selected="true">Schlosspark mit Mäander</button>
         <button type="button" role="tab" data-view="burg" aria-selected="false">Alte Burg (Hangmotte)</button>
+        <button type="button" role="tab" data-view="labyrinth" aria-selected="false">Salomonsiegel-Labyrinth – neu</button>
       </div>
       <div class="stage-wrap">
         <model-viewer id="mv"
@@ -69,6 +72,37 @@
     </div>
     <noscript><p>Ohne JavaScript sind die Schalter nicht verfügbar; die Bilder unten zeigen dieselben Ansichten.</p></noscript>
     <figure class="bild"><img src="../assets/img/orte/alfter-bei-bonn/ansicht-maeander.jpg" alt="Schrägansicht des Schlossparks Alfter bei Bonn mit zwei Mäanderläufen und einer Kennzahlentabelle" loading="lazy" data-lightbox="../assets/img/orte/alfter-bei-bonn/ansicht-maeander.jpg" data-caption="Park mit Mäander M1 (westlich) und M2 (im Park), mit den Kennzahlen im Bild. KI-Vision, * U.V."><figcaption>Park mit Mäander M1 (westlich) und M2 (im Park), mit den Kennzahlen im Bild. KI-Vision, * U.V.</figcaption></figure>
+  </section>
+
+  <section id="salomonsiegel">
+    <h2>Salomonsiegel um die Hangmotte</h2>
+    <p>Das Salomonische Siegel ist hier ein <strong>Weg, der sich wie ein Labyrinth um den Hügel windet</strong>, in der Art keltischer Meditations- und Prozessionswege. Die neue Anlage folgt dem Chartres-Prinzip (11 Umgänge, 4 Quadranten, Rosette, Lunationen) und der Idee einer Steinrinne mit Wasserlauf; sie ist eine <strong>eigene Anlage</strong>, kein Abbild der Kathedrale von Chartres und kein Abbild des Bonner Brunnens. Das Steinlabyrinth mit der etwa 40 m langen Wasserrinne in Bonn steht auf dem <strong>Friedensplatz</strong> (Labyrinthbrunnen von Joachim Schürmann, 1988/89), nicht auf dem Marktplatz (dort die Marktfontaine von 1777).</p>
+    <p class="satz-kultur">Der Schutz des Kulturerbes vor Verlust (Denkmalschutz und UNESCO-Kulturerbe-Kriterien) stützt das Vorhaben.</p>
+
+    <h3>Salomonsiegel – Entwurf</h3>
+    <p>Die bisherige Variante bleibt als Entwurf sichtbar: die Szene R3 B (Kuppel, Meditationshügel und angedeutete Siegel-Läufe) und die ältere Park-Anlage mit sechs Teichen, Rinnen und Mittelbecken.</p>
+    <figure class="bild"><img src="../assets/img/orte/alfter-bei-bonn/entwurf-r3b-draufsicht.jpg" alt="Draufsicht der älteren Salomonsiegel-Entwurfsszene R3 B mit Hügeln, Becken und Wasserläufen" loading="lazy" data-lightbox="../assets/img/orte/alfter-bei-bonn/entwurf-r3b-draufsicht.jpg" data-caption="Salomonsiegel – Entwurf, Draufsicht (R3 B). TRELLIS-Szene, KI-Vision, Maße angenommen, kein Aufmaß. * U.V."><figcaption>Salomonsiegel – Entwurf, Draufsicht (R3 B). TRELLIS-Szene, KI-Vision, Maße angenommen, kein Aufmaß. * U.V.</figcaption></figure>
+    <figure class="bild"><img src="../assets/img/orte/alfter-bei-bonn/entwurf-r3b-schraeg.jpg" alt="Schrägansicht der älteren Salomonsiegel-Entwurfsszene R3 B" loading="lazy" data-lightbox="../assets/img/orte/alfter-bei-bonn/entwurf-r3b-schraeg.jpg" data-caption="Salomonsiegel – Entwurf, schräg (R3 B). KI-Vision, * U.V."><figcaption>Salomonsiegel – Entwurf, schräg (R3 B). KI-Vision, * U.V.</figcaption></figure>
+    <figure class="bild"><img src="../assets/img/orte/alfter-bei-bonn/entwurf-siegel-parkvariante.jpg" alt="Ältere Salomonsiegel-Parkvariante mit sechs Teichen und verbindenden Rinnen um ein Mittelbecken" loading="lazy" data-lightbox="../assets/img/orte/alfter-bei-bonn/entwurf-siegel-parkvariante.jpg" data-caption="Salomonsiegel – Entwurf: ältere Park-Variante mit sechs Teichen, Rinnen und Mittelbecken. KI-Vision auf DGM1/DOP, Geobasis NRW, dl-de/zero-2.0. * U.V."><figcaption>Salomonsiegel – Entwurf: ältere Park-Variante mit sechs Teichen, Rinnen und Mittelbecken. KI-Vision auf DGM1/DOP, Geobasis NRW, dl-de/zero-2.0. * U.V.</figcaption></figure>
+
+    <h3>Salomonsiegel-Labyrinth – neu</h3>
+    <p>Elf begehbare Umgänge liegen in einem Band von etwa 37 m bis 56 m um den Mottenmittelpunkt und folgen dem Gelände (DGM1). Die äußeren Umgänge greifen in den Rosarium-Ring (R 50–59,6 m); die Spiral-Hügelbeet-Rosenbeete bleiben Zwischenringe, Formreferenz <a href="https://patents.google.com/patent/DE10307771B4/de" target="_blank" rel="noopener">DE10307771B4 (U. Rosenkranz)</a>. Eine Steinrinne läuft neben dem Weg und wird vom Burggraben (Einstau (neu)) ** gespeist, mit Kaskaden am SW-Hang. Im Modell ist der Weg der Knoten <code>OPTION_Salomonsiegel_Labyrinth</code> (Reiter oben).</p>
+    <figure class="bild"><img src="../assets/img/orte/alfter-bei-bonn/plan-v5-labyrinth-draufsicht.jpg" alt="Plan der Hangmotte Alfter bei Bonn mit dem neuen Salomonsiegel-Labyrinthweg" loading="lazy" data-lightbox="../assets/img/orte/alfter-bei-bonn/plan-v5-labyrinth-draufsicht.jpg" data-caption="Plan-Draufsicht des Salomonsiegel-Labyrinths (neu): 11 Umgänge, Rosette, Lunationen, Steinrinne und Zulauf. KI-Vision, * U.V."><figcaption>Plan-Draufsicht des Salomonsiegel-Labyrinths (neu): 11 Umgänge, Rosette, Lunationen, Steinrinne und Zulauf. KI-Vision, * U.V.</figcaption></figure>
+    <figure class="bild"><img src="../assets/img/orte/alfter-bei-bonn/ansicht-v5-labyrinth-draufsicht.jpg" alt="Draufsicht des neuen Labyrinthwegs um die Alte Burg bei Alfter bei Bonn" loading="lazy" data-lightbox="../assets/img/orte/alfter-bei-bonn/ansicht-v5-labyrinth-draufsicht.jpg" data-caption="Draufsicht, Salomonsiegel-Labyrinth (neu), Wald ausgeblendet. Weg 3.268,8 m, meditatives Tempo 1,2 km/h ≈ 163 min *. KI-Vision."><figcaption>Draufsicht, Salomonsiegel-Labyrinth (neu), Wald ausgeblendet. Weg 3.268,8 m, meditatives Tempo 1,2 km/h ≈ 163 min *. KI-Vision.</figcaption></figure>
+    <figure class="bild"><img src="../assets/img/orte/alfter-bei-bonn/ansicht-v5-labyrinth-schraeg.jpg" alt="Schrägansicht des neuen Labyrinthwegs um die Hangmotte" loading="lazy" data-lightbox="../assets/img/orte/alfter-bei-bonn/ansicht-v5-labyrinth-schraeg.jpg" data-caption="Schrägansicht, Salomonsiegel-Labyrinth (neu), mit Steinrinne und Kaskaden **. KI-Vision."><figcaption>Schrägansicht, Salomonsiegel-Labyrinth (neu), mit Steinrinne und Kaskaden **. KI-Vision.</figcaption></figure>
+    <figure class="bild"><img src="../assets/img/orte/alfter-bei-bonn/ansicht-v5-labyrinth-detail-rinne.jpg" alt="Nahaufnahme der Steinrinne und der Kaskaden am Südwest-Hang der Motte" loading="lazy" data-lightbox="../assets/img/orte/alfter-bei-bonn/ansicht-v5-labyrinth-detail-rinne.jpg" data-caption="Detail Steinrinne und Kaskaden, Zulauf vom Burggraben (Einstau (neu)) **. Dauerzufluss 1 l/s, Manning n = 0,025 *. KI-Vision."><figcaption>Detail Steinrinne und Kaskaden, Zulauf vom Burggraben (Einstau (neu)) **. Dauerzufluss 1 l/s, Manning n = 0,025 *. KI-Vision.</figcaption></figure>
+    <div class="tab-scroll"><table class="kenn-table"><thead><tr><th>Größe</th><th class="num">Salomonsiegel-Labyrinth – neu *</th></tr></thead><tbody>
+      <tr><td>Umgänge · Quadranten · Lunationen</td><td class="num">11 · 4 · 108 (eigene Anzahl)</td></tr>
+      <tr><td>Weg, Breite 1,10 m</td><td class="num">3.268,8 m</td></tr>
+      <tr><td>Höhe entlang des Weges</td><td class="num">141,46–155,50 m NHN</td></tr>
+      <tr><td>Höhenmeter auf / ab</td><td class="num">152,8 / 149,2 m</td></tr>
+      <tr><td>Längsgefälle mittel / max.</td><td class="num">10,51 % / 50,66 % (Stufen am Steilhang *)</td></tr>
+      <tr><td>Gehzeit, meditatives Tempo 1,2 km/h *</td><td class="num">163,4 min</td></tr>
+      <tr><td>Steinrinne, Dauerzufluss 1 l/s *</td><td class="num">3.263,4 m, Fall der Kaskaden 2,5 m</td></tr>
+      <tr><td>Fließgeschwindigkeit, innerer Umgang SW *</td><td class="num">0,19 m/s, Fr 0,42 (strömend)</td></tr>
+      <tr><td>Stein / Erde (Planum und Rinnen-Aushub) *</td><td class="num">431,7 / 356,0 m³</td></tr>
+    </tbody></table></div>
+    <p class="muted">Quellen zu den Vorbildern (nur Orientierung): Labyrinthbrunnen am Friedensplatz, <a href="https://bonn.wiki/wiki/Labyrinthbrunnen_am_Friedensplatz" target="_blank" rel="noopener">bonn.wiki</a>, <a href="https://kioer-bonn.de/kunstwerke-details/schuermann-labyrinthbrunnen" target="_blank" rel="noopener">KIÖR Bonn</a>, <a href="https://de.wikipedia.org/wiki/Friedensplatz_(Bonn)" target="_blank" rel="noopener">Wikipedia Friedensplatz</a>; Foto-Nachweis: <a href="https://commons.wikimedia.org/wiki/File:Bonn-brunnen-am-friedensplatz-01.jpg" target="_blank" rel="noopener">Andreas Axel Kirch, CC BY-SA 4.0</a> (nicht in die Seite eingebettet). Chartres: <a href="https://pop.culture.gouv.fr/notice/palissy/IM28000478" target="_blank" rel="noopener">POP/Palissy IM28000478</a> (Durchmesser 12,89 m, Weg 261,50 m), <a href="https://www.labyrinthos.net/Chartres%20FAQs.pdf" target="_blank" rel="noopener">Saward, Chartres FAQs</a>, <a href="https://measureandnumber.org/plates/chartres-labyrinth.html" target="_blank" rel="noopener">Kuipers / measureandnumber.org</a>.</p>
   </section>
 
   <section id="kennzahlen">
@@ -184,14 +218,15 @@
       <li>Verfahren Mäander: Sinus-generierte Kurve (Langbein &amp; Leopold 1966), Sinuosität = 1/J₀(ω); Wellenlänge ≈ 11 × Bordvollbreite (Leopold &amp; Wolman 1960); Rauheit nach Cowan (1956) und Arcement &amp; Schneider (1989, USGS Water-Supply Paper 2339), als Annahme *</li>
       <li>Patent der Hügelbeet-Figur: <a href="https://patents.google.com/patent/DE10307771B4/de" target="_blank" rel="noopener">DE10307771B4 (U. Rosenkranz)</a></li>
       <li>3D-Viewer <a href="https://modelviewer.dev/">model-viewer</a> (Apache-2.0) und Draco-Decoder (Apache-2.0), beide lokal eingebunden</li>
+      <li>Salomonsiegel-Labyrinth (neu): eigene CPU-Anlage nach Chartres-Prinzip und in Anlehnung an den Labyrinthbrunnen am Friedensplatz in Bonn; kein Abbild. Quellen siehe Abschnitt <a href="#salomonsiegel">Salomonsiegel</a></li>
     </ul>
-    <p class="muted" style="margin:.7rem 0 0;font-size:.9rem">Alle Werte der Mäanderrechnung (Dauerzufluss 1 l/s, Rauheit, Kolmation 0,3, Kolkmaße) und alle Maße des Entwurfs sind Annahmen (*). Daten, Skripte und Rechenwege liegen im Projektordner (<code>3d/real/v4</code>).</p></div>
+    <p class="muted" style="margin:.7rem 0 0;font-size:.9rem">Alle Werte der Mäanderrechnung (Dauerzufluss 1 l/s, Rauheit, Kolmation 0,3, Kolkmaße) und alle Maße des Entwurfs, einschließlich des Labyrinthwegs, sind Annahmen (*). Daten, Skripte und Rechenwege liegen im Projektordner (<code>3d/real/v4</code>, <code>3d/real/v5-salomonsiegel</code>).</p></div>
   </section>
   <p class="legend-foot"><em>* U.V. (unter Vorbehalt) · ** später klären · *** rechtlich derzeit nicht realisierbar</em></p>
   <div class="recht-foot" id="rechtshinweise">
     <p>* Denkmalrecht: DSchG NRW § 15 Abs. 2 (Untere Denkmalbehörde), §§ 16, 18; das LVR-Amt für Bodendenkmalpflege wirkt fachlich beratend.</p>
     <p>* Forstrecht: LFoG NRW § 39 (Waldumwandlung, Variante B).</p>
-    <p>** Wasserrecht (Mäander, Burggraben – später klären): WHG §§ 8, 9, 36, 67–68; LWG NRW § 22.</p>
+    <p>** Wasserrecht (Mäander, Burggraben, Steinrinne des Labyrinths – später klären): WHG §§ 8, 9, 36, 67–68; LWG NRW § 22.</p>
   </div>
 </main>
 <footer class="site-footer"><div class="wrap">Daten-Scout mit ARCHY · <a href="../impressum.html">Impressum</a></div></footer>
