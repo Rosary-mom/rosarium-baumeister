@@ -841,7 +841,7 @@
     {
       "slug": "schloss-alfter",
       "name": "Schloss Alfter",
-      "ort": "Alfter",
+      "ort": "Alfter bei Bonn",
       "bundesland": "Nordrhein-Westfalen",
       "typ": "weltlich",
       "gruendung": "1117 / 1721",
@@ -853,10 +853,42 @@
       "kompatibilitaet": "geeignet für Neuanlage vor Ort",
       "begruendung": "Rosengarten nur rudimentär mit Bassin – Wiederbelebung denkbar; Eigentümer fehlend (Einschätzung privat)",
       "mark": "**",
-      "leitidee": "Bassin wird Kreislaufteich",
-      "images": [],
+      "leitidee": "Bassin wird Kreislaufteich – mit Mäanderlauf",
+      "images": [
+        {
+          "src": "assets/img/orte/alfter-bei-bonn/ansicht-maeander.jpg",
+          "label": "KI-Vision · Park mit Mäander (v4)",
+          "ki": true
+        },
+        {
+          "src": "assets/img/orte/alfter-bei-bonn/ansicht-alte-burg-B.jpg",
+          "label": "KI-Vision · Alte Burg, Variante B (v4)",
+          "ki": true
+        },
+        {
+          "src": "assets/img/orte/alfter-bei-bonn/ansicht-burggraben-detail.jpg",
+          "label": "KI-Vision · Burggraben-Detail, Einstau (neu) (v4)",
+          "ki": true
+        },
+        {
+          "src": "assets/img/orte/alfter-bei-bonn/karte-altlaeufe.jpg",
+          "label": "Kandidaten früherer Wasserläufe (v4)",
+          "ki": true
+        },
+        {
+          "src": "assets/img/orte/alfter-bei-bonn/historische-orte-lageplan.jpg",
+          "label": "Historische Orte, Lageplan (v4)",
+          "ki": true
+        },
+        {
+          "src": "assets/img/orte/alfter-bei-bonn/retention-drossel.jpg",
+          "label": "Retention und Mäander (v4)",
+          "ki": true
+        }
+      ],
       "has_plan": true,
-      "has_archy": true
+      "has_archy": true,
+      "detail_3d": "orte/alfter-bei-bonn.html#drei-d"
     },
     {
       "slug": "villa-monrepos",
@@ -927,5 +959,5 @@
       "ki": true
     }
   ],
-  "generated": "2026-10-31"
+  "generated": "2026-11-30"
 }

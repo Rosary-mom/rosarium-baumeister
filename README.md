@@ -11,6 +11,7 @@ Zusätzlich auf Vercel: <https://rosarium-baumeister-q1ae.vercel.app/>
 - `orte/<slug>.html` – Baumeister-Plan v2 je Ort inkl. ARCHY-Belege
 - `impressum.html` – Credits und Lizenzhinweise (Kontaktdaten Platzhalter)
 - `orte/rot-an-der-rot.html#drei-d` – interaktive 3-D-Ansicht (KI-Vision)
+- `orte/alfter-bei-bonn.html#drei-d` – interaktive 3-D-Ansicht Alfter bei Bonn, Variante B (Schlosspark mit Mäander, Alte Burg; KI-Vision)
 - `assets/` – CSS, JS (Lightbox/Filter), KI-Bilder, Web-GLB
 
 ## Legende
@@ -22,8 +23,9 @@ Zusätzlich auf Vercel: <https://rosarium-baumeister-q1ae.vercel.app/>
 - Wikipedia-Auszüge: **CC BY-SA** (Link und Attribution je Ort)
 - KI-Bilder: als **KI-Vision** gekennzeichnet, keine Bauvorlage
 - 3-D-Modell Rot an der Rot: [TRELLIS](https://github.com/microsoft/TRELLIS) (Microsoft, **MIT-Lizenz**), gekennzeichnet als **KI-Vision, Maße angenommen, kein Aufmaß**
-- 3-D-Viewer: [model-viewer](https://modelviewer.dev/) (Google, **Apache-2.0**)
-- Patent [DE10307771B4](https://patents.google.com/patent/DE10307771B4/de): verlinkt, Text nicht geprüft (U.V.)
+- 3-D-Modelle Alfter bei Bonn (Variante B): eigene CPU-Berechnung, **KI-Vision, Maße angenommen, kein Aufmaß**. Quellen: Geobasis NRW (DGM1, DOM1, DOP, LoD2), [dl-de/zero-2.0](https://www.govdata.de/dl-de/zero-2-0); GSK3E NRW, dl-de/zero-2.0; IS BK50, © Geologischer Dienst NRW, [dl-de/by-2.0](https://www.govdata.de/dl-de/by-2-0); © OpenStreetMap-Mitwirkende, [ODbL](https://www.openstreetmap.org/copyright); DWD KOSTRA-DWD-2020 (GeoNutzV)
+- 3-D-Viewer: [model-viewer](https://modelviewer.dev/) (Google, **Apache-2.0**). Rot an der Rot: Version 4.4.0 über das Google-CDN. Alfter bei Bonn: dieselben Dateien lokal (`assets/vendor/`), Draco-Decoder 1.5.6 lokal (`assets/3d/draco/`, Apache-2.0)
+- Patent [DE10307771B4](https://patents.google.com/patent/DE10307771B4/de) (U. Rosenkranz): verlinkt, Text nicht geprüft (U.V.)
 
 ## Lokal ansehen
 
@@ -32,4 +34,4 @@ python3 -m http.server 8765
 # http://127.0.0.1:8765/
 ```
 
-Stand: 27.11.2026 (Europe/Berlin) · 3-D-Ansicht Rot an der Rot ergänzt; Ortstabelle sonst unverändert seit 31.10.2026
+Stand: 30.11.2026 (Europe/Berlin) · 3-D-Ansicht Alfter bei Bonn (Variante B) ergänzt; korrigierte Ortsseite `orte/schloss-alfter.html`
