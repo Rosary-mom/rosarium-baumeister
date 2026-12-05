@@ -13,6 +13,9 @@ Ein lokaler Server ist nötig (ES-Module und `fetch` laufen nicht über `file://
 
 Live im Rosarium Baumeister: `buffett-burg/` auf der veröffentlichten Seite.
 
+## Warren-Wiki & Büffet-Bot
+`wiki/` ist eine statische Seite (Wiki zu den 9 Kriterien und 3 Burgen, Lernpfad, Chat-Feld mit BM25-Suche im Browser). Index: `wiki/daten/passagen.json` (Kurzpassagen mit Jahr, Seite, Quelle), Inhalte: `wiki/daten/wiki.json`. Kein Server, keine KI-API, keine Kosten. Recherchehilfe, keine Anlageberatung.
+
 ## Dateien
 | Datei | Zweck |
 | --- | --- |

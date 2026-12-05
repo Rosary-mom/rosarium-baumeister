@@ -1,0 +1,153 @@
+{
+ "kriterien": [
+  {
+   "key": "kompetenz",
+   "name": "Circle of Competence",
+   "de": "Kompetenzkreis",
+   "frage": "Verstehe ich das Geschäft?",
+   "text": "Buffett beurteilt nur Geschäfte, die er wirklich versteht. Der Kreis darf klein sein, wichtig ist, seine Grenze ehrlich zu kennen und innerhalb zu bleiben.",
+   "bild": "Goldener Ring um die Burg: größer = besser verstanden."
+  },
+  {
+   "key": "moat",
+   "name": "Moat",
+   "de": "Burggraben (dauerhafter Wettbewerbsvorteil)",
+   "frage": "Hält ein Vorteil die Konkurrenz fern?",
+   "text": "Ein Graben ist alles, was ein Geschäft dauerhaft vor Wettbewerbern schützt, etwa eine starke Marke, niedrige Kosten oder eine treue Kundschaft. Entscheidend ist, ob der Graben über die Jahre breiter wird oder schmaler.",
+   "bild": "Breite des Burggrabens."
+  },
+  {
+   "key": "management",
+   "name": "Management & Kapitalallokation",
+   "de": "Management und Kapitalverteilung",
+   "frage": "Führt das Team verlässlich?",
+   "text": "Gutes Management ist ehrlich, denkt wie ein Eigentümer und setzt erwirtschaftetes Geld sinnvoll ein: neu investieren, Schulden tilgen, Gewinne ausschütten oder Aktien zurückkaufen.",
+   "bild": "Zahl der Wappenbanner auf Türmen und Bergfried (1 bis 5)."
+  },
+  {
+   "key": "owner",
+   "name": "Owner Earnings",
+   "de": "Eigentümergewinn",
+   "frage": "Was bleibt wirklich an Gewinn?",
+   "text": "Owner Earnings fragen, wie viel Geld den Eigentümern tatsächlich bleibt, nachdem man Abschreibungen und nötige Investitionen berücksichtigt hat. Der ausgewiesene Bilanzgewinn kann davon abweichen.",
+   "bild": "Goldene Lichter auf der Straße zum Marktplatz: mehr und schnellere Lichter = mehr Eigentümergewinn."
+  },
+  {
+   "key": "wert",
+   "name": "Innerer Wert",
+   "de": "Innerer Wert (Intrinsic Value)",
+   "frage": "Was ist das Ganze wert?",
+   "text": "Der innere Wert ist nach Buffett der abgezinste Wert des Geldes, das dem Unternehmen über seine restliche Lebensdauer entnommen werden kann. Er ist eine Schätzung mit Unsicherheit, kein exakter Wert, und etwas anderes als der Buchwert.",
+   "bild": "Mauerstärke. Ihr Wachstum über die Jahre ist eine Modellannahme."
+  },
+  {
+   "key": "marge",
+   "name": "Sicherheitsmarge",
+   "de": "Sicherheitsmarge (Margin of Safety)",
+   "frage": "Wie viel Abstand zum Preis?",
+   "text": "Die Sicherheitsmarge ist der Abstand zwischen geschätztem Wert und Preis. Er schützt vor Irrtümern der eigenen Schätzung. Das Motto geht auf Benjamin Graham zurück.",
+   "bild": "Turmhöhe."
+  },
+  {
+   "key": "market",
+   "name": "Mr. Market",
+   "de": "Mr. Market (Marktschwankungen)",
+   "frage": "Bleibe ich bei Marktlaunen ruhig?",
+   "text": "Mr. Market ist Grahams Bild für die Börse: ein launischer Teilhaber, der täglich Preise nennt. Man darf sein Angebot nutzen oder ignorieren. Er ist dazu da, zu dienen, nicht zu führen.",
+   "bild": "Wellen im Graben: ruhiges Wasser = Gelassenheit."
+  },
+  {
+   "key": "lang",
+   "name": "Langfristigkeit",
+   "de": "Langfristigkeit (Haltedauer)",
+   "frage": "Trägt es über Jahrzehnte?",
+   "text": "Buffett denkt in Jahrzehnten. Wer ein Geschäft wirklich versteht und seinem Management vertraut, muss nicht ständig handeln. Seine Lieblings-Haltedauer nennt er scherzhaft: für immer.",
+   "bild": "Zahl und Größe der alten Bäume um die Burg."
+  },
+  {
+   "key": "schulden",
+   "name": "Schulden",
+   "de": "Schulden (Verschuldung)",
+   "frage": "Wie solide ist die Finanzierung?",
+   "text": "Buffett nutzt Fremdkapital sehr sparsam. Wer wenig geliehenes Geld braucht, übersteht auch schwierige Zeiten, in denen Kreditgeber nicht mehr mitspielen.",
+   "bild": "Zugbrücke: flach = wenig Schulden, hochgezogen = viel."
+  }
+ ],
+ "burgen": [
+  {
+   "id": "coca-cola",
+   "name": "Coca-Cola",
+   "art": "Unternehmen",
+   "text": "Die Burg für ein einzelnes Unternehmen. Buffett erwähnt Coca-Cola in den Briefen seit 1986 immer wieder, vor allem im Zusammenhang mit Marke, Markt und langer Haltedauer."
+  },
+  {
+   "id": "versicherung-float",
+   "name": "Versicherung float",
+   "art": "Branche / Thema",
+   "text": "Float ist Geld, das Versicherer vorab als Prämie einnehmen und erst später für Schäden auszahlen. Dazwischen kann es angelegt werden. Ob das gut ist, hängt davon ab, was dieser Vorrat kostet (siehe die Fundstellen zu „cost of float“)."
+  },
+  {
+   "id": "zeitungen",
+   "name": "Zeitungen",
+   "art": "Branche / Thema",
+   "text": "Zeitungen sind ein Thema, über das Buffett über Jahre in den Briefen schreibt (zum Beispiel zur Buffalo News und zur Washington Post). Der Bogen findet hier weniger Stellen, in denen Thema und Kriterium zugleich vorkommen, deshalb sind die Werte niedriger. Das sagt nichts über die Qualität von Zeitungen."
+  }
+ ],
+ "lernpfad": [
+  {
+   "nr": 1,
+   "titel": "Das Burgtor: Kompetenzkreis",
+   "ziel": "Du lernst, die Grenzen des eigenen Verständnisses ehrlich zu ziehen, bevor du ein Geschäft beurteilst.",
+   "frage": "Welches Geschäft könnte ich einem Kind in drei Sätzen erklären, und wo komme ich ins Stocken?"
+  },
+  {
+   "nr": 2,
+   "titel": "Der Burggraben: dauerhafter Wettbewerbsvorteil",
+   "ziel": "Du erkennst, was ein Geschäft vor Wettbewerbern schützt, am Beispiel der Marke Coca-Cola.",
+   "frage": "Wird der Graben um diese Burg mit den Jahren breiter oder schmaler, und woran sehe ich das?"
+  },
+  {
+   "nr": 3,
+   "titel": "Die Mauerstärke: Owner Earnings und innerer Wert",
+   "ziel": "Du unterscheidest ausgewiesenen Gewinn von dem, was den Eigentümern wirklich bleibt und im Unternehmen angespart (thesauriert) wird.",
+   "frage": "Wie viel bleibt nach Abschreibungen und nötigen Investitionen übrig, und was ist das Geschäft deshalb wert?"
+  },
+  {
+   "nr": 4,
+   "titel": "Die Vorratskammer: Versicherung und Float",
+   "ziel": "Du verstehst, warum Buffett vorab eingenommene Versicherungsprämien als Kapital betrachtet, das man bis zur Schadenzahlung arbeiten lassen kann.",
+   "frage": "Was kostet dieser „Vorrat“ das Unternehmen, und was geschieht, wenn die Schäden höher ausfallen als erwartet?"
+  },
+  {
+   "nr": 5,
+   "titel": "Der Burgherr: Management und Kapitalverteilung",
+   "ziel": "Du lernst, die Verantwortlichen danach zu beurteilen, wie sie erwirtschaftetes Geld einsetzen.",
+   "frage": "Würde ich diesen Menschen mein eigenes Familienunternehmen anvertrauen?"
+  },
+  {
+   "nr": 6,
+   "titel": "Wenn der Graben austrocknet: das Beispiel Zeitungen",
+   "ziel": "Du siehst, dass selbst ein starker Burggraben sich verändern kann, wenn die Welt sich wandelt.",
+   "frage": "Welche Entwicklung hat den Schutz der Zeitungen geschwächt, und wie hat Buffett darüber gesprochen?"
+  },
+  {
+   "nr": 7,
+   "titel": "Vor den Toren: Mr. Market und Sicherheitsmarge",
+   "ziel": "Du lernst, Kursschwankungen als Angebot und nicht als Urteil zu sehen und einen Abstand für eigene Irrtümer einzuplanen.",
+   "frage": "Was würde ich tun, wenn der Kurs morgen halbiert wäre, und wie groß ist mein Puffer, falls ich mich irre?"
+  },
+  {
+   "nr": 8,
+   "titel": "Die lange Belagerung: Langfristigkeit und Schulden",
+   "ziel": "Du prüfst, ob ein Geschäft auch lange, schwierige Zeiten ohne fremdes Geld übersteht.",
+   "frage": "Würde ich es halten, wenn die Börse zehn Jahre geschlossen wäre, und reichen die Vorräte, falls die Kreditgeber nicht mehr helfen?"
+  }
+ ],
+ "startfragen": [
+  "Was ist ein Burggraben nach Buffett?",
+  "Warum hält Buffett Coca-Cola schon so lange?",
+  "Was bedeutet „Float“ bei Versicherungen?",
+  "Wer ist Mr. Market?",
+  "Wie prüfe ich ein Unternehmen mit den neun Kompass-Kriterien?"
+ ]
+}

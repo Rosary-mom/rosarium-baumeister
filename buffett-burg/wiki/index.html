@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Warren-Wiki & Büffet-Bot · Recherchehilfe, keine Anlageberatung</title>
+<meta name="description" content="Warren-Wiki zu den 9 Buffett-Kriterien und den drei Burgen, mit Büffet-Bot: Suche in Kurzpassagen aus Buffetts Briefen, ohne Server und ohne Kosten.">
+<link rel="stylesheet" href="wiki.css">
+</head>
+<body>
+<header class="kopf">
+  <div class="wrap">
+    <a class="marke" href="./">Warren-Wiki</a>
+    <nav>
+      <a href="#bot">Büffet-Bot</a><a href="#belegdichte">Belegdichte</a><a href="#kriterien">Kriterien</a><a href="#burgen">Burgen</a><a href="#lernpfad">Lernpfad</a><a href="#quellen">Quellen</a>
+      <a class="zurueck" href="../">← Buffett-Burg</a><a class="zurueck" href="../../">Rosarium-Spirale</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="bot" class="block">
+    <h1>Büffet-Bot: Rat und Tat aus Buffetts Briefen</h1>
+    <p class="lead">Stell eine Frage, zum Beispiel zu einem der neun Kriterien oder zu einer der drei Burgen. Der Bot sucht in <b id="anzahl">…</b> Kurzpassagen aus den Aktionärsbriefen und Hauptversammlungen und zeigt dir die besten Fundstellen mit Jahr und Quelle. Er läuft ganz in deinem Browser, ohne Server und ohne KI-Dienst.</p>
+    <div class="chat" id="chat" aria-live="polite">
+      <div class="msg bot"><p>Willkommen! Ich bin der Büffet-Bot, eine Recherchehilfe. Wähle eine Beispielfrage oder tippe deine eigene (Deutsch oder Englisch).</p></div>
+    </div>
+    <div class="start" id="start"></div>
+    <form id="form" class="eingabe" autocomplete="off">
+      <input id="frage" type="text" placeholder="z. B. Was ist ein Burggraben nach Buffett?" aria-label="Deine Frage">
+      <button type="submit">Fragen</button>
+    </form>
+    <p class="hinweis">Recherchehilfe, keine Anlageberatung. Keine Kauf-, Verkaufs- oder Halteempfehlungen und keine Kursprognosen. Zitate sind Kurzauszüge im englischen Original; deutsche Fassungen sind sinngemäß.</p>
+  </section>
+
+  <section id="belegdichte" class="block">
+    <h2>Belegdichte: was die Zahl der Burg bedeutet</h2>
+    <p>Die Werte der drei Burgen (Skala 0 bis 10) sind die <b>Belegdichte</b> im Buffett-Archiv: Wie viele Fundstellen zu Thema und Kriterium gibt es, und wie stark passen sie zur Suche? Der Wert sagt, wie gut ein Kriterium im Archiv belegt ist. Er ist <b>keine Qualitätsnote</b>. Ein niedriger Wert heißt „wenige Fundstellen“, nicht „schlechtes Unternehmen“.</p>
+    <p>So wird gerechnet: Basis 2 Punkte (die geprüften Kernbelege gibt es immer), dazu 1,5 Punkte je Fundstelle, die Thema und Kriterium zugleich trifft (höchstens zwei), dazu bis zu 5 Punkte aus der mittleren Trefferstärke der Suche. Die Mauer-Wachstumsreihe in der Burg-Ansicht ist eine Modellannahme.</p>
+    <p class="klein">Grundlage: die frei zugängliche Sammlung „Warren Buffett Through the Years“ (4.839 Seiten). „Seite“ bedeutet hier die PDF-Seite dieser Sammlung, nicht die Originalseite des Briefs.</p>
+  </section>
+
+  <section id="kriterien" class="block">
+    <h2>Die neun Kompass-Kriterien</h2>
+    <p>Jedes Kriterium hat ein Bild in der Burg. Klappe eine Karte auf, um Erklärung, Werte der drei Burgen und Fundstellen zu sehen.</p>
+    <div id="kritListe" class="karten"></div>
+  </section>
+
+  <section id="burgen" class="block">
+    <h2>Die drei Burgen</h2>
+    <div id="burgListe" class="karten"></div>
+  </section>
+
+  <section id="lernpfad" class="block">
+    <h2>Lernpfad: Rundgang durch die Buffett-Burg</h2>
+    <p>Acht Lektionen im Bild der Burg, zusammengestellt von ARCHY. Jede Lektion hat eine Leitfrage, die du dem Bot stellen kannst.</p>
+    <ol id="lernListe" class="lern"></ol>
+  </section>
+
+  <section id="quellen" class="block">
+    <h2>Quellen und Hinweise</h2>
+    <ul class="klein">
+      <li>Berkshire-Aktionärsbriefe 1977–2022 und Hauptversammlungs-Transkripte 1994–2019 aus der freien Sammlung „Warren Buffett Through the Years“ (12mv2.com). Die Originalbriefe liegen unter <a href="https://www.berkshirehathaway.com/letters/letters.html" target="_blank" rel="noopener">berkshirehathaway.com/letters</a>.</li>
+      <li>Hier stehen nur <b>Kurzauszüge</b> (ein bis drei Sätze) mit Jahr, Seite und Link. Volltexte der Briefe sind nicht Teil dieser Seite. Die Rechte an den Texten liegen bei Warren E. Buffett bzw. Berkshire Hathaway.</li>
+      <li>Der Index ist automatisch aus den Briefen gezogen und kann Lücken und Fehler enthalten (zum Beispiel Zeilenumbrüche aus dem PDF). Der Brief für 2020 fehlt in der Sammlung. Als „geprüft“ markierte Zitate wurden wörtlich im PDF-Text gegengeprüft.</li>
+      <li>Die Zusatzquelle „Mind of Wall Street“ (Leon 2003) ist bewusst nicht im Index.</li>
+      <li><b>Recherchehilfe, keine Anlageberatung.</b> Keine Kauf-, Verkaufs- oder Halteempfehlung, keine Prognose.</li>
+    </ul>
+  </section>
+</main>
+<footer class="fuss"><div class="wrap">Warren-Wiki · Stand 5.12.2026 (Europe/Berlin) · <a href="../">Buffett-Burg</a> · <a href="../../">Rosarium-Spirale</a></div></footer>
+<script src="wiki.js"></script>
+</body>
+</html>
