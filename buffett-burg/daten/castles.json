@@ -1,0 +1,394 @@
+{
+ "hinweis": "Recherchehilfe, keine Anlageberatung. Der Wert ist die Belegdichte im Buffett-Archiv (Zahl und Stärke der Fundstellen), keine Qualitätsnote. Die Mauer-Wachstumsreihe ist eine Modellannahme.",
+ "skala": "0-10; Belegdichte (Zahl/Staerke der Fundstellen), kein Qualitaetsurteil",
+ "jahre": [
+  1990,
+  2022
+ ],
+ "kulissen": [
+  {
+   "id": "alte-burg",
+   "name": "Alte Burg Alfter",
+   "datei": "assets/kulissen/alte-burg.webp",
+   "quelle": "ansicht-alte-burg-B.jpg",
+   "hinweis": "KI-Vision, Maße angenommen, keine Bauvorlage. Gelände: Geobasis NRW, dl-de/zero-2.0."
+  },
+  {
+   "id": "burggraben",
+   "name": "Burggraben Alfter",
+   "datei": "assets/kulissen/burggraben.webp",
+   "quelle": "ansicht-burggraben-detail.jpg",
+   "hinweis": "KI-Vision, Maße angenommen, keine Bauvorlage. Gelände: Geobasis NRW, dl-de/zero-2.0."
+  },
+  {
+   "id": "maeander",
+   "name": "Schlosspark mit Mäander",
+   "datei": "assets/kulissen/maeander.webp",
+   "quelle": "ansicht-maeander.jpg",
+   "hinweis": "KI-Vision, Maße angenommen, keine Bauvorlage. Gelände: Geobasis NRW, dl-de/zero-2.0."
+  },
+  {
+   "id": "labyrinth",
+   "name": "Salomonsiegel-Labyrinth",
+   "datei": "assets/kulissen/labyrinth.webp",
+   "quelle": "ansicht-v5-labyrinth-schraeg.jpg",
+   "hinweis": "KI-Vision, Maße angenommen, keine Bauvorlage. Gelände: Geobasis NRW, dl-de/zero-2.0."
+  }
+ ],
+ "kulisse_start": "maeander",
+ "kriterien": [
+  {
+   "key": "kompetenz",
+   "name": "Circle of Competence",
+   "kurz": "Kompetenzkreis"
+  },
+  {
+   "key": "moat",
+   "name": "Moat",
+   "kurz": "Burggraben"
+  },
+  {
+   "key": "management",
+   "name": "Management & Kapitalallokation",
+   "kurz": "Management"
+  },
+  {
+   "key": "owner",
+   "name": "Owner Earnings",
+   "kurz": "Eigentümergewinn"
+  },
+  {
+   "key": "wert",
+   "name": "Innerer Wert",
+   "kurz": "Innerer Wert"
+  },
+  {
+   "key": "marge",
+   "name": "Sicherheitsmarge",
+   "kurz": "Sicherheitsmarge"
+  },
+  {
+   "key": "market",
+   "name": "Mr. Market",
+   "kurz": "Mr. Market"
+  },
+  {
+   "key": "lang",
+   "name": "Langfristigkeit",
+   "kurz": "Langfristigkeit"
+  },
+  {
+   "key": "schulden",
+   "name": "Schulden",
+   "kurz": "Schulden"
+  }
+ ],
+ "burgen": [
+  {
+   "id": "coca-cola",
+   "name": "Coca-Cola",
+   "gruppe": "Bewertungsbogen",
+   "art": "Unternehmen",
+   "daten": "Belegdichte",
+   "erfunden": false,
+   "quelle": "bewertungsbogen_Coca_Cola.csv",
+   "kulisse": "alte-burg",
+   "scores": {
+    "kompetenz": 6.0,
+    "moat": 6.0,
+    "management": 5.0,
+    "owner": 6.0,
+    "wert": 7.0,
+    "marge": 5.0,
+    "market": 5.5,
+    "lang": 5.0,
+    "schulden": 5.0
+   },
+   "belege": {
+    "kompetenz": {
+     "treffer_thema": 2,
+     "stellen": 6
+    },
+    "moat": {
+     "treffer_thema": 2,
+     "stellen": 6
+    },
+    "management": {
+     "treffer_thema": 2,
+     "stellen": 6
+    },
+    "owner": {
+     "treffer_thema": 2,
+     "stellen": 5
+    },
+    "wert": {
+     "treffer_thema": 2,
+     "stellen": 6
+    },
+    "marge": {
+     "treffer_thema": 2,
+     "stellen": 6
+    },
+    "market": {
+     "treffer_thema": 2,
+     "stellen": 6
+    },
+    "lang": {
+     "treffer_thema": 2,
+     "stellen": 6
+    },
+    "schulden": {
+     "treffer_thema": 2,
+     "stellen": 6
+    }
+   },
+   "belegjahre": [
+    1966,
+    2017
+   ],
+   "wachstum": [
+    0.0274,
+    0.0574,
+    0.0912,
+    0.1142,
+    0.1483,
+    0.1691,
+    0.1954,
+    0.2361,
+    0.2633,
+    0.2892,
+    0.3129,
+    0.3345,
+    0.3733,
+    0.4007,
+    0.4296,
+    0.4504,
+    0.4854,
+    0.5134,
+    0.5492,
+    0.5784,
+    0.6099,
+    0.6441,
+    0.6857,
+    0.7249,
+    0.7453,
+    0.7757,
+    0.8096,
+    0.8439,
+    0.8867,
+    0.9201,
+    0.9551,
+    0.9751,
+    1.0
+   ],
+   "pos": [
+    -2.0,
+    18.0
+   ]
+  },
+  {
+   "id": "versicherung-float",
+   "name": "Versicherung float",
+   "gruppe": "Bewertungsbogen",
+   "art": "Branche / Thema",
+   "daten": "Belegdichte",
+   "erfunden": false,
+   "quelle": "bewertungsbogen_Versicherung_float.csv",
+   "kulisse": "burggraben",
+   "scores": {
+    "kompetenz": 6.0,
+    "moat": 7.5,
+    "management": 6.0,
+    "owner": 7.5,
+    "wert": 7.0,
+    "marge": 5.5,
+    "market": 6.0,
+    "lang": 6.0,
+    "schulden": 6.0
+   },
+   "belege": {
+    "kompetenz": {
+     "treffer_thema": 2,
+     "stellen": 6
+    },
+    "moat": {
+     "treffer_thema": 2,
+     "stellen": 5
+    },
+    "management": {
+     "treffer_thema": 2,
+     "stellen": 5
+    },
+    "owner": {
+     "treffer_thema": 2,
+     "stellen": 4
+    },
+    "wert": {
+     "treffer_thema": 2,
+     "stellen": 6
+    },
+    "marge": {
+     "treffer_thema": 2,
+     "stellen": 6
+    },
+    "market": {
+     "treffer_thema": 2,
+     "stellen": 5
+    },
+    "lang": {
+     "treffer_thema": 2,
+     "stellen": 5
+    },
+    "schulden": {
+     "treffer_thema": 2,
+     "stellen": 5
+    }
+   },
+   "belegjahre": [
+    1966,
+    2019
+   ],
+   "wachstum": [
+    0.027,
+    0.0606,
+    0.0841,
+    0.1139,
+    0.1399,
+    0.1729,
+    0.2011,
+    0.2321,
+    0.2662,
+    0.2986,
+    0.3359,
+    0.3771,
+    0.413,
+    0.4519,
+    0.4734,
+    0.5016,
+    0.5357,
+    0.569,
+    0.5921,
+    0.6316,
+    0.6631,
+    0.6823,
+    0.7134,
+    0.7461,
+    0.7686,
+    0.7896,
+    0.8247,
+    0.8641,
+    0.8911,
+    0.9105,
+    0.9348,
+    0.9666,
+    1.0
+   ],
+   "pos": [
+    30.0,
+    10.0
+   ]
+  },
+  {
+   "id": "zeitungen",
+   "name": "Zeitungen",
+   "gruppe": "Bewertungsbogen",
+   "art": "Branche / Thema",
+   "daten": "Belegdichte",
+   "erfunden": false,
+   "quelle": "bewertungsbogen_Zeitungen.csv",
+   "kulisse": "maeander",
+   "scores": {
+    "kompetenz": 2.0,
+    "moat": 2.5,
+    "management": 2.5,
+    "owner": 3.0,
+    "wert": 4.0,
+    "marge": 2.0,
+    "market": 2.5,
+    "lang": 2.0,
+    "schulden": 2.0
+   },
+   "belege": {
+    "kompetenz": {
+     "treffer_thema": 0,
+     "stellen": 6
+    },
+    "moat": {
+     "treffer_thema": 0,
+     "stellen": 6
+    },
+    "management": {
+     "treffer_thema": 0,
+     "stellen": 6
+    },
+    "owner": {
+     "treffer_thema": 0,
+     "stellen": 5
+    },
+    "wert": {
+     "treffer_thema": 0,
+     "stellen": 6
+    },
+    "marge": {
+     "treffer_thema": 0,
+     "stellen": 6
+    },
+    "market": {
+     "treffer_thema": 0,
+     "stellen": 6
+    },
+    "lang": {
+     "treffer_thema": 0,
+     "stellen": 6
+    },
+    "schulden": {
+     "treffer_thema": 0,
+     "stellen": 6
+    }
+   },
+   "belegjahre": [
+    1966,
+    2013
+   ],
+   "wachstum": [
+    0.0201,
+    0.0411,
+    0.0718,
+    0.1006,
+    0.1405,
+    0.1807,
+    0.2152,
+    0.2417,
+    0.2758,
+    0.3151,
+    0.3524,
+    0.3776,
+    0.4194,
+    0.4475,
+    0.4682,
+    0.4897,
+    0.5089,
+    0.5387,
+    0.5619,
+    0.6044,
+    0.6406,
+    0.6603,
+    0.6834,
+    0.7098,
+    0.7418,
+    0.7717,
+    0.8145,
+    0.856,
+    0.8754,
+    0.9072,
+    0.9335,
+    0.9742,
+    1.0
+   ],
+   "pos": [
+    12.0,
+    -24.0
+   ]
+  }
+ ]
+}

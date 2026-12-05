@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Buffett-Burg · Recherchehilfe, keine Anlageberatung</title>
+<style>
+  :root{--sand:#efe6d6;--gold:#b8902f;--bord:#6b1028;--tinte:#2a0810;--sandd:#dccaa8}
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;overflow:hidden;font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;color:var(--tinte);
+    background:#efe6d6 url(assets/kulissen/maeander.webp) center 35%/cover no-repeat}
+  #c{position:fixed;inset:0;width:100%;height:100%;display:block}
+  .panel{position:fixed;background:rgba(239,230,214,.92);border:1px solid var(--gold);border-radius:10px;
+    box-shadow:0 4px 18px rgba(42,8,16,.18);backdrop-filter:blur(3px)}
+  header.panel{left:12px;top:12px;right:12px;padding:8px 14px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;
+    pointer-events:none;background:linear-gradient(90deg,rgba(107,16,40,.93),rgba(107,16,40,.82));color:var(--sand);border-color:var(--gold)}
+  header h1{margin:0;font-size:21px;letter-spacing:.04em;font-weight:600}
+  header .badge{font-size:12.5px;padding:2px 9px;border:1px solid var(--gold);border-radius:99px;color:#f1dfa8}
+  header .badge.b2{background:var(--gold);color:var(--tinte);font-weight:700}
+  header a.back{pointer-events:auto;color:var(--sand);text-decoration:none;border:1px solid var(--gold);border-radius:99px;padding:2px 9px;font-size:12.5px}
+  header a.back:hover{background:var(--gold);color:var(--tinte)}
+  #legende{left:12px;top:64px;width:330px;max-height:calc(100% - 190px);overflow:auto;padding:10px 14px 12px;font-size:13px;line-height:1.35}
+  #legende h2,#detail h2{margin:0 0 6px;font-size:15px;color:var(--bord);display:flex;justify-content:space-between;align-items:center}
+  #legende button.toggle{all:unset;cursor:pointer;color:var(--gold);font-size:12px;border:1px solid var(--gold);border-radius:6px;padding:1px 7px}
+  #legende table{border-collapse:collapse;width:100%}
+  #legende td{padding:3px 0;vertical-align:top;border-top:1px dotted var(--sandd)}
+  #legende td:first-child{width:46%;padding-right:6px;font-weight:600;color:var(--bord)}
+  #legende .sub{margin:8px 0 3px;font-weight:700;color:var(--bord)}
+  #legende.zu .inhalt{display:none}
+  .hinweis{font-size:11.5px;color:#5a3a30;margin-top:8px}
+  #detail{right:12px;top:64px;width:340px;max-height:calc(100% - 190px);overflow:auto;padding:10px 14px 12px;font-size:13px;display:none}
+  #detail .art{font-size:12px;color:#6a4a3a;margin-bottom:6px}
+  .zeile{display:grid;grid-template-columns:128px 1fr 30px;gap:6px;align-items:center;margin:4px 0}
+  .zeile .n{font-weight:600}.zeile .w{text-align:right;font-variant-numeric:tabular-nums}
+  .bar{height:9px;background:var(--sandd);border-radius:5px;overflow:hidden}
+  .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--bord))}
+  .zeile small{grid-column:1 / 4;color:#6a4a3a;font-size:11.5px;margin-top:-2px}
+  #liste{left:12px;bottom:96px;padding:6px 10px;display:flex;gap:6px;flex-wrap:wrap;max-width:calc(100% - 24px);font-size:12px;align-items:center}
+  #kulisse{left:12px;bottom:56px;padding:6px 10px;display:flex;gap:6px;flex-wrap:wrap;max-width:calc(100% - 24px);font-size:12px;align-items:center}
+  #liste button,#kulisse button{font:inherit;cursor:pointer;background:var(--sand);border:1px solid var(--gold);border-radius:99px;padding:2px 9px;color:var(--bord)}
+  #liste button.sel,#liste button:hover,#kulisse button.sel,#kulisse button:hover{background:var(--bord);color:var(--sand)}
+  #kulisse .lab{font-weight:700;color:var(--bord);margin-right:2px}
+  #zeit{left:12px;right:12px;bottom:12px;padding:7px 14px;display:flex;align-items:center;gap:12px;font-size:13px}
+  #zeit input[type=range]{flex:1;accent-color:var(--bord)}
+  #zeit button,#zeit label{font:inherit;cursor:pointer}
+  #zeit button{background:var(--bord);color:var(--sand);border:0;border-radius:6px;padding:3px 12px}
+  #jahr{font-weight:700;color:var(--bord);width:3.2em;text-align:center}
+  #fuss{right:14px;bottom:102px;font-size:11.5px;padding:3px 10px;color:#5a3a30;max-width:42%;text-align:right}
+  @media (max-width:900px){#legende{width:250px;font-size:12px}#detail{width:270px}#fuss{display:none}}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<header class="panel">
+  <a class="back" href="../index.html">← Rosarium-Spirale</a>
+  <h1>Buffett-Burg</h1>
+  <span class="badge b2">Recherchehilfe, keine Anlageberatung</span>
+  <span class="badge">Belegdichte aus dem Buffett-Archiv</span>
+  <span class="badge" style="margin-left:auto">3D-Simulation · Kulissen: Schlosspark Alfter</span>
+</header>
+
+<aside id="legende" class="panel">
+  <h2>Legende <button class="toggle" id="legZu">ein/aus</button></h2>
+  <div class="inhalt">
+  <table id="legTab"></table>
+  <div class="sub">Weitere Bilder</div>
+  <table>
+    <tr><td>Viele Burgen</td><td>Portfolio: eigenständige Territorien. Jede Farbfläche gehört zu einer Burg.</td></tr>
+    <tr><td>Goldene Lichtpunkte</td><td>Cashflow auf den Wegen. Mehr und schnellere Lichter = höhere Owner Earnings.</td></tr>
+    <tr><td>Karren</td><td>Logistik / Nachschub zwischen den Burgen und dem Marktplatz. Noch ohne Daten, gleichmäßig (Platzhalter).</td></tr>
+    <tr><td>Marktplatz</td><td>Knotenpunkt in der Mitte, an dem alle Wege zusammenlaufen.</td></tr>
+    <tr><td>Kulisse Alfter</td><td>Terraforming-Ansichten aus dem Schlosspark Alfter bei Bonn (KI-Vision, Maße angenommen). Über die Schalter unten wählbar, beim Klick auf eine Burg wechselt die zugeordnete Kulisse.</td></tr>
+    <tr><td>Hanfkultur am Burggraben</td><td>Kleine Feldreihen als Landschaftsform aus dem Alfter-Entwurf, augenzwinkernd. Keine Aussage zu Konsum oder Gesundheit.</td></tr>
+  </table>
+  <div class="hinweis">Skala 0 bis 10. Der Wert ist die <b>Belegdichte</b> im Buffett-Archiv: Zahl und Stärke der Fundstellen, keine Qualitätsnote. Niedrig heißt „wenige Fundstellen“, nicht „schlechtes Unternehmen“. Coca-Cola ist ein Unternehmen; Versicherung float und Zeitungen sind Themen. Das Wachstum der Mauer über die Jahre ist eine Modellannahme. Recherchehilfe, keine Anlageberatung.</div>
+  </div>
+</aside>
+
+<aside id="detail" class="panel"></aside>
+<div id="liste" class="panel"></div>
+<div id="kulisse" class="panel"><span class="lab">Kulisse Alfter</span><span id="kulisseBtns"></span></div>
+<div id="zeit" class="panel">
+  <button id="play">▶ Jahre abspielen</button>
+  <span>Mauerwachstum (Modellannahme) seit</span><b>1990</b>
+  <input id="jahrReg" type="range" min="1990" max="2022" value="2022">
+  <span id="jahr">2022</span>
+  <label><input id="pulsChk" type="checkbox" checked> Nachschubwege</label>
+</div>
+<div id="fuss" class="panel">Recherchehilfe, keine Anlageberatung · Kulissen: KI-Vision Schlosspark Alfter, Maße angenommen. Gelände: Geobasis NRW, dl-de/zero-2.0.</div>
+
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
