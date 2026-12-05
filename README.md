@@ -12,6 +12,7 @@ Zusätzlich auf Vercel: <https://rosarium-baumeister-q1ae.vercel.app/>
 - `impressum.html` – Credits und Lizenzhinweise (Kontaktdaten Platzhalter)
 - `orte/rot-an-der-rot.html#drei-d` – interaktive 3-D-Ansicht (KI-Vision)
 - `orte/alfter-bei-bonn.html#drei-d` – interaktive 3-D-Ansicht Alfter bei Bonn, Variante B (Schlosspark mit Mäander, Alte Burg; KI-Vision)
+- `buffett-burg/lied/` – Lied „Der Graben bleibt breit“ (Fidelio, Gesamtfassung, Stimme synthetisch; startet nicht von allein)
 - `buffett-burg/wiki/` – Warren-Wiki und Büffet-Bot (clientseitige Suche über Kurzpassagen aus Buffetts Briefen, ohne Server/KI)
 - `buffett-burg/` – Buffett-Burg, 3-D-Ansicht dreier Bewertungsbögen (Coca-Cola, Versicherung float, Zeitungen) mit Kulissen aus dem Schlosspark Alfter
 - `assets/` – CSS, JS (Lightbox/Filter), KI-Bilder, Web-GLB
@@ -37,4 +38,4 @@ python3 -m http.server 8765
 # http://127.0.0.1:8765/
 ```
 
-Stand: 5.12.2026 (Europe/Berlin) · Buffett-Burg (3-D-Ansicht) und Warren-Wiki ergänzt
+Stand: 5.12.2026 (Europe/Berlin) · Buffett-Burg, Warren-Wiki und Lied ergänzt

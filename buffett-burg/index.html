@@ -47,6 +47,18 @@
   #zeit button{background:var(--bord);color:var(--sand);border:0;border-radius:6px;padding:3px 12px}
   #jahr{font-weight:700;color:var(--bord);width:3.2em;text-align:center}
   #fuss{right:14px;bottom:102px;font-size:11.5px;padding:3px 10px;color:#5a3a30;max-width:42%;text-align:right}
+
+  #fuss{display:none}
+  #musik{right:14px;bottom:56px;z-index:6;padding:6px 10px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px;max-width:min(460px,48%)}
+  #musik button{font:inherit;cursor:pointer;background:var(--sand);border:1px solid var(--gold);border-radius:99px;padding:2px 9px;color:var(--bord)}
+  #musik button:hover,#musik button[aria-pressed=true]{background:var(--bord);color:var(--sand)}
+  #musik .t{font-variant-numeric:tabular-nums;color:var(--bord);min-width:5.8em}
+  #musik .liedtext{flex-basis:100%;margin:2px 0 0}
+  #musik .liedtext summary{cursor:pointer;color:var(--bord);font-weight:700}
+  #musik .liedtext .klein{font-size:11px;color:#5a3a30;margin:.3em 0}
+  #musik .liedtext p{margin:.35em 0;line-height:1.35}
+  #musik .liedtext[open]{max-height:36vh;overflow:auto}
+  @media (max-width:900px){#musik{max-width:calc(100% - 24px);left:12px;right:12px;bottom:56px}#kulisse{bottom:102px}#liste{bottom:142px}}
   @media (max-width:900px){#legende{width:250px;font-size:12px}#detail{width:270px}#fuss{display:none}}
 </style>
 </head>
@@ -71,6 +83,7 @@
     <tr><td>Goldene Lichtpunkte</td><td>Cashflow auf den Wegen. Mehr und schnellere Lichter = höhere Owner Earnings.</td></tr>
     <tr><td>Karren</td><td>Logistik / Nachschub zwischen den Burgen und dem Marktplatz. Noch ohne Daten, gleichmäßig (Platzhalter).</td></tr>
     <tr><td>Marktplatz</td><td>Knotenpunkt in der Mitte, an dem alle Wege zusammenlaufen.</td></tr>
+    <tr><td>Lied</td><td>„Der Graben bleibt breit“ (Fidelio). Startet nicht von allein. Die Stimme ist synthetisch. Der Knopf „Klagelied“ springt auf 2:50.</td></tr>
     <tr><td>Warren-Wiki &amp; Büffet-Bot</td><td>Nachschlagen und Fragen stellen: <a href="wiki/">Zum Warren-Wiki</a> mit Erklärungen zu den neun Kriterien, Fundstellen aus den Briefen und einem Bot, der im Browser sucht.</td></tr>
     <tr><td>Kulisse Alfter</td><td>Terraforming-Ansichten aus dem Schlosspark Alfter bei Bonn (KI-Vision, Maße angenommen). Über die Schalter unten wählbar, beim Klick auf eine Burg wechselt die zugeordnete Kulisse.</td></tr>
     <tr><td>Hanfkultur am Burggraben</td><td>Kleine Feldreihen als Landschaftsform aus dem Alfter-Entwurf, augenzwinkernd. Keine Aussage zu Konsum oder Gesundheit.</td></tr>
@@ -82,6 +95,80 @@
 <aside id="detail" class="panel"></aside>
 <div id="liste" class="panel"></div>
 <div id="kulisse" class="panel"><span class="lab">Kulisse Alfter</span><span id="kulisseBtns"></span></div>
+<div id="musik" class="panel">
+  <audio id="liedAudio" src="lied/der-graben-bleibt-breit.mp3" preload="none"></audio>
+  <button type="button" id="liedPlay" aria-label="Lied abspielen oder anhalten">▶ Lied</button>
+  <button type="button" id="liedKlage" title="Springt zum Klagelied in e-Moll">Klagelied</button>
+  <span class="t" id="liedZeit" title="„Der Graben bleibt breit“ · die Stimme ist synthetisch · startet nicht von allein">0:00 / 3:56</span>
+  <details class="liedtext">
+  <summary>Liedtext</summary>
+  <p class="klein">„Der Graben bleibt breit“ · Fidelio, 5.12.2026. Die Stimme ist synthetisch (Klangskizze). Alle Namen im Text sind erfundene Aliasse. Das Lied ist ein Lied, kein Rat. Recherchehilfe, keine Anlageberatung.</p>
+  <p><em>Es war einmal am weiten Graben.</em></p>
+  <p><b>Strophe 1</b><br>
+  Herr Markt, der Wirt, lud alle ein,<br>
+  zum Fest am Burgentor,<br>
+  und alle wollten gleich den Fisch,<br>
+  Gedräng wie nie zuvor.</p>
+  <p><b>Refrain</b><br>
+  Breit der Graben, dick die Mauer,<br>
+  war das Krieg? Nein, war’s Büffet!<br>
+  Alle drängten, schoben, schnauften,<br>
+  wer geduldig wartet, siegt.</p>
+  <p><b>Strophe 2</b><br>
+  Der Herr Gelassen saß am Rand<br>
+  und sah dem Treiben zu,<br>
+  Herr Markt war launisch, hin und her,<br>
+  er blieb in aller Ruh.</p>
+  <p>→ Refrain</p>
+  <p><b>Strophe 3</b><br>
+  Sein Graben breit, die Mauer dick,<br>
+  Gewinn macht Stein um Stein,<br>
+  der Nachschub rollte Jahr um Jahr<br>
+  im Takt, ganz still und fein.</p>
+  <p>→ Refrain</p>
+  <p><b>Brücke</b> (I-Ging-Orakel „Der Durchbruch“, Hexagramm 43)<br>
+  Kein Krieg, nur Durchbruch, fest und klar,<br>
+  die Tür bleibt aufgetan,<br>
+  der Segen rollt den Weg hinab<br>
+  zu Dorf und kleiner Burg.<br><br>
+  Nun hält Herr Gelassen den Takt,<br>
+  Geduld baut Stein um Stein,<br>
+  und was er still nach unten gibt,<br>
+  das bleibt den Kleinen treu.</p>
+  <p><b>Druiden-Intermezzo</b><br>
+  Wann treffen wir uns drei uns wieder,<br>
+  bei Donner, Blitz, ihr Wetterlieder?<br>
+  When the battle’s lost and won,<br>
+  ist’s Warren verloren, gewonnen,<br>
+  am Graben treffen wir uns wieder.<br><br>
+  Kein Krieg, ein Durchbruch durch die Mauer,<br>
+  Herr Markt mag donnern, stürmen, schreien,<br>
+  doch still erwächst die steinerne Dauer,<br>
+  den Kleinen rollt der Nachschub in Reihen,<br>
+  so darf der Segen unten gedeihen.<br><br>
+  Herr Gelassen sagt’s in stiller Sage,<br>
+  doch legt er selbst es auf die Waage:<br>
+  neunundneunzig Teile den Kleinen,<br>
+  einer bleibt im eigenen Haus alleine —<br>
+  sein Kreis gewann, er teilt die Tage.<br><br>
+  Herr Gelassen geht den Takt der Gassen,<br>
+  den Kleinen ist ihr Teil gelassen,<br>
+  drei Nornen spinnen Zeit zu Tal,<br>
+  Valhalls Büffet winkt, ein offnes Mahl,<br>
+  am Schild im Tor steht: G. Lasson.</p>
+  <p><b>Klagelied</b> (e-Moll, ab 2:50)<br>
+  Weit der Graben, still die Wege,<br>
+  Herr Gelassen, schlaf in Ruh.<br>
+  Dein Vermächtnis trägt die Kleinen,<br>
+  Frieden deckt den Takt nun zu.<br><br>
+  Bedenk, dass auch du sterblich bist,<br>
+  so wirst du weise, eh die Zeit verfliesst.</p>
+  <p><b>Schluss</b><br>
+  Und wenn die Burgen nicht verfallen sind, dann stehen sie noch heute.<br>
+  Hut ab, Herr Gelassen.</p>
+</details>
+
+</div>
 <div id="zeit" class="panel">
   <button id="play">▶ Jahre abspielen</button>
   <span>Mauerwachstum (Modellannahme) seit</span><b>1990</b>
@@ -93,5 +180,6 @@
 
 <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
 <script type="module" src="app.js"></script>
+<script src="lied/player.js"></script>
 </body>
 </html>
