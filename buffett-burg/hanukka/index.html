@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Warren Buffett Memorial · Hanukka-Abend</title>
+<meta name="description" content="Hanukka-Abend zur Buffett-Burg: Hanukkia mit Kerzen, Dreidel-Spiel und Spielgeld-Auktion. Ohne Echtgeld, ohne Server.">
+<link rel="stylesheet" href="hanukka.css">
+</head>
+<body>
+<header class="kopf">
+  <div class="wrap">
+    <a class="marke" href="./">Hanukka-Abend 🕎</a>
+    <nav>
+      <a href="#kerzen">Kerzen</a><a href="#dreidel">Dreidel</a><a href="#auktion">Auktion</a><a href="#memorial">Memorial</a>
+      <a class="zurueck" href="../">← Buffett-Burg</a><a class="zurueck" href="../wiki/">Warren-Wiki</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="block titel">
+    <h1>Warren Buffett Memorial · Hanukka-Abend</h1>
+    <p class="lead">Ein Abend zum Würdigen und Lernen: Kerzen anzünden, den Dreidel drehen, Gelt gewinnen und es in einer Spielgeld-Auktion einsetzen. <span class="klein">Spielgeld, keine echte Auktion.</span></p>
+  </section>
+
+  <section id="kerzen" class="block">
+    <h2>1 · Die Hanukkia</h2>
+    <p id="kerzenText" class="lead"></p>
+    <div class="buehne">
+      <svg id="hanukkia" viewBox="0 0 560 300" role="img" aria-label="Hanukkia mit acht Kerzen und Schamasch"></svg>
+    </div>
+    <div class="knoepfe">
+      <button type="button" id="anzuenden" class="gross">🕯️ Erste Kerze anzünden</button>
+      <button type="button" id="loeschen" class="leise">Kerzen löschen</button>
+      <span class="nachtwahl">Nacht: <span id="naechte"></span></span>
+    </div>
+    <p id="schabbatHinweis" class="hinweis"></p>
+  </section>
+
+  <section id="dreidel" class="block">
+    <h2>2 · Dreidel-Spiel</h2>
+    <p class="lead">1 bis 4 Spieler am selben Gerät. Jeder startet mit 10 Gelt (Schoko-Münzen, reines Spielgeld). Zu Beginn und wann immer der Topf leer ist, legt jeder 1 Gelt in den Topf.</p>
+    <div class="regeln">
+      <div><b>נ Nun</b> · nichts passiert</div>
+      <div><b>ג Gimel</b> · du nimmst den ganzen Topf</div>
+      <div><b>ה He</b> · du nimmst die Hälfte (aufgerundet)</div>
+      <div><b>ש Schin</b> · du legst 1 Gelt in den Topf</div>
+    </div>
+    <div class="knoepfe">
+      <span>Spieler: <span id="spielerWahl"></span></span>
+      <button type="button" id="neuesSpiel" class="leise">Neu starten</button>
+    </div>
+    <div class="spielfeld">
+      <div class="dreidelbox">
+        <div class="szene"><div id="dreidelKoerper"><div class="griff"></div><div class="prisma" id="prisma"></div><div class="spitze"></div></div></div>
+        <button type="button" id="drehen" class="gross">🪀 Dreidel drehen</button>
+        <div id="ergebnis" class="ergebnis" aria-live="polite">Bereit zum Drehen.</div>
+      </div>
+      <div class="tafel">
+        <div class="topf">Topf: <b id="topf">0</b> 🍫</div>
+        <div id="spielerListe" class="spielerliste"></div>
+        <div id="runde" class="klein"></div>
+        <div id="log" class="log" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="auktion" class="block">
+    <h2>3 · Auktion: „Mittagessen mit dem weisen Lehrer“</h2>
+    <p class="lead">Nach dem Vorbild einer Charity-Lunch-Auktion: Ihr bietet euer erspieltes Gelt auf drei symbolische Lose. Der Höchstbietende gewinnt. Bei gleichem Gebot zählt das Windhund-Prinzip: <i>First come, first served</i>, wer zuerst geboten hat, behält den Vorrang. Ein Gast am Tisch bietet mit.</p>
+    <p class="klein" id="auktionHinweis">Spielgeld, keine echte Auktion. Keine Zahlung, kein Echtgeld.</p>
+    <div class="knoepfe"><button type="button" id="auktionStart" class="gross">🔨 Auktion eröffnen</button></div>
+    <div id="losbuehne" class="losbuehne" hidden>
+      <div class="los">
+        <div class="losnr" id="losNr"></div>
+        <h3 id="losName"></h3>
+        <p id="losText"></p>
+      </div>
+      <div class="gebot">Höchstgebot: <b id="hoechst">–</b> 🍫 <span id="hoechstWer"></span></div>
+      <div id="ruf" class="ruf" aria-live="assertive">Wer bietet?</div>
+      <div id="bieter" class="bieter"></div>
+      <div class="knoepfe"><button type="button" id="naechstesLos" class="leise" hidden>Nächstes Los ▶</button></div>
+    </div>
+    <div id="auktionErgebnis" class="auktionergebnis" aria-live="polite"></div>
+  </section>
+
+  <section id="memorial" class="block">
+    <h2>4 · Memorial: Würdigung und Vermächtnis</h2>
+    <p>„Memorial“ meint hier das Würdigen und Weitergeben: Vom weisen Lehrer zu lernen ist eine Kunst und nie eine Schande. Seine Briefe an die Aktionäre sind ein offenes Lehrbuch über Geduld, Maß und Anstand. Im <a href="../wiki/">Warren-Wiki</a> kannst du nachschlagen, was dort steht, und in der <a href="../">Buffett-Burg</a> die Kriterien als Mauern ansehen.</p>
+    <p>Das Windhund-Prinzip „First come, first served“ gilt beim Lunch-Platz: Wer zuerst da ist, bekommt den Platz am Tisch. Zu Hanukka passt das Licht, das man teilt, ohne dass es weniger wird.</p>
+    <div class="musik">
+      <audio id="liedAudio" src="../lied/der-graben-bleibt-breit.mp3" preload="none"></audio>
+      <button type="button" id="liedPlay" aria-pressed="false">▶ Fidelios Lied „Der Graben bleibt breit“</button>
+      <span id="liedZeit" class="klein">0:00</span>
+      <span class="klein">Startet nicht von allein. Die Stimme ist synthetisch.</span>
+    </div>
+    <p class="klein">Recherchehilfe und Spiel, keine Anlageberatung. Spielgeld, keine echte Auktion.</p>
+  </section>
+</main>
+<script src="hanukka.js"></script>
+</body>
+</html>

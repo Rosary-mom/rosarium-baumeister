@@ -1,0 +1,70 @@
+:root{--sand:#efe6d6;--gold:#b8902f;--bord:#6b1028;--tinte:#2a0810;--sandd:#dccaa8;--muted:#5a3a30;--blau:#1d3a78}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;color:var(--tinte);background:#f6efe2;line-height:1.5}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+.kopf{position:sticky;top:0;z-index:5;background:linear-gradient(90deg,#6b1028,#7c1a35);color:var(--sand);border-bottom:2px solid var(--gold)}
+.kopf .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding-top:8px;padding-bottom:8px}
+.marke{font-size:20px;font-weight:700;letter-spacing:.04em;color:var(--sand);text-decoration:none}
+.kopf nav{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
+.kopf nav a{color:#f1dfa8;text-decoration:none}.kopf nav a:hover{text-decoration:underline}
+.kopf nav a.zurueck{border:1px solid var(--gold);border-radius:99px;padding:0 9px;color:var(--sand)}
+.block{padding:22px 0 14px;border-bottom:1px dotted var(--sandd)}
+h1{font-size:26px;margin:.2em 0 .3em;color:var(--bord)}h2{font-size:21px;margin:0 0 .4em;color:var(--bord)}h3{margin:.2em 0;color:var(--bord)}
+.lead{font-size:16px;margin:.3em 0 .8em}
+.klein{font-size:12.5px;color:var(--muted)}
+.hinweis{font-size:14px;background:#fbf4e1;border-left:4px solid var(--gold);padding:8px 12px;border-radius:4px}
+a{color:var(--bord)}
+button{font:inherit;cursor:pointer;border-radius:99px;border:1px solid var(--gold);background:var(--sand);color:var(--bord);padding:5px 14px}
+button:hover:not(:disabled){background:var(--bord);color:var(--sand)}
+button:disabled{opacity:.45;cursor:not-allowed}
+button.gross{background:var(--bord);color:var(--sand);font-size:17px;padding:9px 20px;font-weight:700}
+button.gross:hover:not(:disabled){background:var(--gold);color:var(--tinte)}
+button.sel{background:var(--bord);color:var(--sand)}
+button.leise{font-size:13px;padding:3px 10px}
+.knoepfe{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:10px 0}
+.nachtwahl button{padding:1px 9px;margin-left:3px;font-size:13px}
+.buehne{background:radial-gradient(ellipse at 50% 100%,#2a0810 0%,#1a0a24 70%);border:2px solid var(--gold);border-radius:12px;padding:8px}
+#hanukkia{width:100%;height:auto;display:block;max-height:380px}
+.flamme{transform-box:fill-box;transform-origin:center bottom;animation:flackern .35s infinite alternate ease-in-out;opacity:0;transition:opacity .6s}
+.flamme.an{opacity:1}
+.glow{opacity:0;transition:opacity .8s}.glow.an{opacity:1}
+@keyframes flackern{from{transform:scale(1,1) rotate(-2deg)}to{transform:scale(.92,1.12) rotate(2deg)}}
+.regeln{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:6px;font-size:14px;background:#fbf4e1;border:1px solid var(--sandd);padding:8px 12px;border-radius:8px}
+.regeln b{color:var(--bord)}
+.spielfeld{display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:18px;align-items:start}
+@media(max-width:720px){.spielfeld{grid-template-columns:1fr}}
+.dreidelbox{display:flex;flex-direction:column;align-items:center;gap:10px;background:#fff8e8;border:1px solid var(--gold);border-radius:12px;padding:12px}
+.szene{perspective:600px;height:215px;padding-bottom:14px;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;width:100%}
+#dreidelKoerper{position:relative;width:96px;display:flex;flex-direction:column;align-items:center;transform-origin:50% 100%}
+.griff{width:12px;height:26px;background:linear-gradient(90deg,#8a6a1a,#d8b24a,#8a6a1a);border-radius:4px 4px 0 0}
+.prisma{position:relative;width:96px;height:96px;transform-style:preserve-3d;transform:rotateX(-12deg) rotateY(0deg)}
+.flaeche{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:58px;font-weight:700;color:#fff3c8;
+  background:linear-gradient(135deg,#1d3a78,#2c56b0);border:2px solid var(--gold);backface-visibility:hidden;font-family:"Times New Roman","David",serif}
+.spitze{width:0;height:0;border-left:48px solid transparent;border-right:48px solid transparent;border-top:44px solid #c9a23c;margin-top:-1px}
+.ergebnis{min-height:3.2em;text-align:center;font-size:15px}
+.ergebnis b{font-size:20px;color:var(--bord)}
+.tafel{background:#fff;border:1px solid var(--sandd);border-radius:12px;padding:12px}
+.topf{font-size:18px;margin-bottom:8px}
+.spielerliste{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.sp{border:2px solid var(--sandd);border-radius:10px;padding:6px 10px;background:#fbf4e1}
+.sp.dran{border-color:var(--bord);background:#f6dfe3;box-shadow:0 0 0 2px rgba(184,144,47,.5)}
+.sp b{display:block;color:var(--bord)}
+.log{margin-top:10px;max-height:150px;overflow:auto;font-size:13.5px;border-top:1px dotted var(--sandd)}
+.log div{padding:2px 0;border-bottom:1px dotted #eee}
+.losbuehne{background:#fff;border:2px solid var(--gold);border-radius:12px;padding:14px;margin-top:10px}
+.los{background:#fbf4e1;border-radius:10px;padding:8px 14px}
+.losnr{font-size:12px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.gebot{font-size:20px;margin:10px 0 4px}
+.ruf{font-size:26px;font-weight:700;color:var(--bord);min-height:1.4em;text-align:center;margin:6px 0}
+.ruf.hammer{color:var(--gold);animation:puls .5s 3}
+@keyframes puls{50%{transform:scale(1.15)}}
+.bieter{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
+.bi{border:1px solid var(--sandd);border-radius:10px;padding:8px;background:#fbf4e1}
+.bi b{color:var(--bord)}
+.bi .bt{display:flex;gap:6px;margin-top:6px}
+.auktionergebnis{margin-top:12px;font-size:15px}
+.auktionergebnis .zeile{background:#fff;border:1px solid var(--sandd);border-left:4px solid var(--gold);border-radius:6px;padding:6px 10px;margin:6px 0}
+.musik{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:10px 0}
+@media (prefers-reduced-motion:reduce){.flamme{animation:none}}
+.dreidelbox button{position:relative;z-index:2}
