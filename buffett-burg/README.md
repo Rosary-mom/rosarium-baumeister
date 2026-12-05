@@ -49,6 +49,9 @@ Vier eigene KI-Vision-Ansichten aus `assets/img/orte/alfter-bei-bonn/` (bereits 
 | Zeitungen | Schlosspark mit Mäander |
 | zusätzlich wählbar | Salomonsiegel-Labyrinth |
 
+## Lied
+„Der Graben bleibt breit“ (Fidelio). Datei `lied/der-graben-bleibt-breit.mp3` (128 kbps, etwa 3:56 min). In der Burg-Ansicht ein dezenten Play/Pause-Knopf und „Klagelied“ (Sprung auf 2:50). Im Warren-Wiki ein Player mit aufklappbarem Text. Die Stimme ist synthetisch. Das Lied startet nicht von allein.
+
 ## Hinweise
 * Recherchehilfe, keine Anlageberatung. Keine Kauf-, Verkaufs- oder Halteempfehlung.
 * Die Wachstumsreihe der Mauer ist eine Modellannahme, keine echten einbehaltenen Gewinne.
