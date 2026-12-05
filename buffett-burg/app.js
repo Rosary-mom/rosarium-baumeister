@@ -499,7 +499,7 @@ function renderDetail(id) {
   d.innerHTML = `<h2>${b.name}<button class="toggle" id="detZu" style="all:unset;cursor:pointer;color:#b8902f;font-size:12px;border:1px solid #b8902f;border-radius:6px;padding:1px 7px">schließen</button></h2>
    <div class="art">${b.art} · Werte = Belegdichte, keine Qualitätsnote</div>
    ${KRIT.map((k) => `<div class="zeile"><span class="n">${k.name}</span><span class="bar"><i style="width:${b.scores[k.key] * 10}%"></i></span><span class="w">${b.scores[k.key].toFixed(1)}</span><small>${FRAGE[k.key]} → ${ABB[k.key][0]}</small></div>`).join('')}
-   <div class="hinweis">Mauerstärke ${year}: ${wallPct} % des Maximums (Modellannahme zu einbehaltenen Gewinnen).<br>${info}${kulTxt ? '<br>' + kulTxt : ''}<br>Recherchehilfe, keine Anlageberatung.</div>`;
+   <div class="hinweis">Mauerstärke ${year}: ${wallPct} % des Maximums (Modellannahme zu einbehaltenen Gewinnen).<br>${info}${kulTxt ? '<br>' + kulTxt : ''}<br>Recherchehilfe, keine Anlageberatung.<br><a href="wiki/#burg-${b.id}">Fundstellen im Warren-Wiki</a> · <a href="wiki/#belegdichte">Was ist Belegdichte?</a> · <a href="wiki/#bot">Büffet-Bot</a></div>`;
   d.style.display = 'block';
   $('detZu').onclick = () => select(null);
 }
@@ -582,4 +582,5 @@ function frame() {
   requestAnimationFrame(frame);
 }
 frame();
+{ const q = new URLSearchParams(location.search).get('burg'); if (q && byId[q]) setTimeout(() => select(q), 600); }
 window.__app = { select, setYear, errors, castles: castles.length, get frames() { return frames; }, ready: true };
