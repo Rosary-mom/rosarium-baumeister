@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vorsorge aus dem Boden – Hanf in Zahlen</title>
+<style>
+/* Sandmorgen: textured gradient, Magnifica Humanitas. Palette: #f7f1e6, #efe6d6, #dccaa8, #c4a15a, #8a6a38. Texture: feines Filmkorn. */
+.mh-verlauf-sandmorgen {
+  background-color: #efe6d6;
+  background-image: url('data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27256%27%20height%3D%27256%27%3E%3Cfilter%20id%3D%27g%27%20x%3D%270%27%20y%3D%270%27%20width%3D%27100%25%27%20height%3D%27100%25%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%270.82%27%20numOctaves%3D%274%27%20stitchTiles%3D%27stitch%27%20result%3D%27n%27%2F%3E%3CfeColorMatrix%20type%3D%27saturate%27%20values%3D%270%27%20in%3D%27n%27%20result%3D%27m%27%2F%3E%3CfeComponentTransfer%20in%3D%27m%27%3E%3CfeFuncA%20type%3D%27table%27%20tableValues%3D%270%201%27%2F%3E%3C%2FfeComponentTransfer%3E%3C%2Ffilter%3E%3Crect%20width%3D%27256%27%20height%3D%27256%27%20filter%3D%27url%28%23g%29%27%20opacity%3D%270.28%27%2F%3E%3C%2Fsvg%3E'), radial-gradient(ellipse at 52% 78%, rgba(232,200,120,0.42) 0%, rgba(232,200,120,0) 62%), linear-gradient(172deg, #f7f1e6 0%, #efe6d6 16%, #dccaa8 46%, #c4a15a 74%, #8a6a38 100%);
+  background-repeat: repeat, no-repeat, no-repeat;
+  background-size: 256px 256px, 100% 100%, 100% 100%;
+  background-blend-mode: overlay, normal, normal;
+}
+
+.mh-kopf{background-color:#6b1028;background-image:url('data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27256%27%20height%3D%27256%27%3E%3Cfilter%20id%3D%27g%27%20x%3D%270%27%20y%3D%270%27%20width%3D%27100%25%27%20height%3D%27100%25%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%270.85%27%20numOctaves%3D%274%27%20stitchTiles%3D%27stitch%27%20result%3D%27n%27%2F%3E%3CfeColorMatrix%20type%3D%27saturate%27%20values%3D%270%27%20in%3D%27n%27%20result%3D%27m%27%2F%3E%3CfeComponentTransfer%20in%3D%27m%27%3E%3CfeFuncA%20type%3D%27table%27%20tableValues%3D%270%201%27%2F%3E%3C%2FfeComponentTransfer%3E%3C%2Ffilter%3E%3Crect%20width%3D%27256%27%20height%3D%27256%27%20filter%3D%27url%28%23g%29%27%20opacity%3D%270.22%27%2F%3E%3C%2Fsvg%3E'),repeating-linear-gradient(180deg, rgba(240,228,204,0.07) 0px, rgba(240,228,204,0.07) 1px, transparent 1px, transparent 5px),linear-gradient(180deg,#2a0810 0%,#6b1028 100%);background-repeat:repeat,no-repeat,no-repeat;background-size:256px 256px,100% 100%,100% 100%;background-blend-mode:overlay,normal,normal}
+
+:root{--sand:#efe6d6;--sand-hell:#f7f1e6;--sand-dunkel:#dccaa8;--gold:#b8902f;--bordeaux:#6b1028;--tinte:#2a0810;--zeder:#3d2a1c;--bronze:#8a6a38;--weih:#4a1820;--gold-hell:#d4bc70}
+*{box-sizing:border-box}
+html{font-size:100%}
+body{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:1.2rem;line-height:1.6;color:var(--tinte);min-height:100vh}
+.skip{position:absolute;left:-999px;top:0;background:var(--sand-hell);color:var(--bordeaux);padding:.5rem 1rem;z-index:10}
+.skip:focus{left:.5rem;top:.5rem;outline:3px solid var(--bordeaux)}
+a{color:var(--bordeaux);text-decoration:underline;text-underline-offset:.15em;text-decoration-thickness:.08em}
+a:hover{color:var(--tinte)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--tinte);outline-offset:2px}
+.huelle{max-width:70rem;margin:0 auto;padding:1rem 1rem 3rem}
+header.kopf{border:2px solid var(--gold);border-radius:12px;padding:1.6rem 1.8rem;color:var(--sand);margin-bottom:1.2rem}
+header.kopf h1{margin:0 0 .3rem;font-size:2.05rem;line-height:1.2;font-weight:700;color:var(--sand)}
+header.kopf p{margin:.2rem 0;color:var(--sand);font-size:1.15rem}
+.marken{display:flex;flex-wrap:wrap;gap:.5rem;margin:.9rem 0 0;padding:0;list-style:none}
+.marken li{border:1.5px solid var(--gold);border-radius:999px;padding:.15rem .8rem;font-size:1rem;color:var(--sand);background:var(--tinte)}
+.platte{background:var(--sand-hell);border:2px solid var(--gold);border-radius:12px;padding:1.3rem 1.6rem;margin:0 0 1.2rem}
+.platte h2{margin:0 0 .5rem;font-size:1.55rem;line-height:1.25;color:var(--bordeaux)}
+.platte p{margin:.4rem 0}
+.raster{display:grid;grid-template-columns:repeat(auto-fit,minmax(21rem,1fr));gap:1.1rem;margin:0 0 1.2rem}
+.kenn{background:var(--sand-hell);border:2px solid var(--gold);border-radius:12px;padding:1.1rem 1.3rem;display:flex;flex-direction:column}
+.kenn .nr{margin:0;font-size:1rem;color:var(--weih);letter-spacing:.04em;text-transform:uppercase}
+.kenn h3{margin:.1rem 0 .3rem;font-size:1.3rem;color:var(--bordeaux);line-height:1.25}
+.kenn .zahl{margin:.1rem 0;font-size:2.5rem;line-height:1.1;font-weight:700;color:var(--bordeaux)}
+.kenn .zahl small{font-size:1.1rem;font-weight:400;color:var(--tinte)}
+.kenn .zus{margin:.1rem 0 .5rem;font-size:1.05rem;color:var(--tinte);font-weight:700}
+.kenn .txt{margin:.2rem 0 .6rem}
+.quellen{margin:auto 0 0;padding:.5rem 0 0;border-top:1px solid var(--sand-dunkel);font-size:1rem;color:var(--tinte)}
+.quellen a{white-space:nowrap}
+.meter{margin:.4rem 0 .6rem}
+.meter .spur{height:1.1rem;background:var(--sand-dunkel);border:1.5px solid var(--tinte);border-radius:3px;position:relative;overflow:hidden}
+.meter .fuell{display:block;height:100%;background:var(--bordeaux)}
+.meter .skala{display:flex;justify-content:space-between;font-size:.95rem;color:var(--tinte);margin-top:.15rem}
+.wasser{display:grid;grid-template-columns:1.1fr 1fr;gap:1.4rem}
+@media(max-width:52rem){.wasser,.nutzung{grid-template-columns:1fr!important}}
+.balken{margin:.4rem 0 0;padding:0;list-style:none}
+.balken li{margin:.55rem 0}
+.balken .zeile{display:flex;align-items:center;gap:.6rem}
+.balken .etikett{flex:0 0 11.5rem;font-size:1rem;color:var(--tinte)}
+.balken .bahn{flex:1;background:var(--sand);border:1px solid var(--sand-dunkel);height:1.5rem;border-radius:3px}
+.balken .b{display:block;height:100%;border-radius:2px}
+.balken .b.ohne{background:var(--bordeaux)}
+.balken .b.mit{background:var(--bronze)}
+.balken .wert{flex:0 0 5.2rem;font-weight:700;font-size:1.05rem;color:var(--tinte);text-align:right}
+.balken h4{margin:.9rem 0 .1rem;font-size:1.1rem;color:var(--bordeaux)}
+.nutzung{display:grid;grid-template-columns:15rem 1fr;gap:1.4rem;align-items:start}
+.bild{margin:0}
+.bild svg{width:100%;height:auto;display:block;background:var(--sand);border:1.5px solid var(--gold);border-radius:10px}
+.bild figcaption{font-size:.95rem;color:var(--weih);margin-top:.3rem}
+.liste{margin:.3rem 0 .3rem 1.2rem;padding:0}
+.liste li{margin:.25rem 0}
+.hinweis{font-size:.9rem;font-style:italic;line-height:1.45;color:var(--weih);margin:.5rem 0 0}
+ol.q{margin:.3rem 0 0 1.6rem;padding:0;font-size:1rem;line-height:1.5}
+ol.q li{margin:.35rem 0;padding-left:.2rem;overflow-wrap:anywhere}
+footer.fuss{border:2px solid var(--gold);border-radius:12px;padding:1rem 1.4rem;background:var(--sand-hell);font-size:.95rem;color:var(--tinte)}
+footer.fuss p{margin:.3rem 0}
+@media print{body{background:#fff!important}}
+
+</style>
+</head>
+<body class="mh-verlauf-sandmorgen">
+<a class="skip" href="#kennzahlen">Zu den Kennzahlen springen</a>
+<div class="huelle">
+<header class="kopf mh-kopf">
+  <h1>Vorsorge aus dem Boden – Hanf in Zahlen</h1>
+  <p>Hanfkultur am Burggraben: sechs belegte Kennzahlen, dazu der Nutzen für Wasser und Erosion. Jede Zahl hat eine Quelle.</p>
+</header>
+
+<section class="platte" aria-labelledby="intro">
+  <h2 id="intro">Warum am Graben Hanf wächst</h2>
+  <p>Nutzhanf durchwurzelt den Boden tief, deckt ihn schnell zu, liefert Faser für Seil und Kleidung und Samen als Nahrung. Die Zahlen unten stammen aus Feldversuchen und Übersichtsarbeiten. Sie gelten für jene Bestände, nicht als Ertrags- oder Klimaversprechen für die Burg oder für Alfter.</p>
+  <p class="hinweis">* Die Werte stammen aus den genannten Versuchen; eine Übertragung auf Burg oder Alfter ist nicht belegt.</p>
+</section>
+
+<main id="kennzahlen">
+<div class="raster">
+
+<article class="kenn" aria-labelledby="k1">
+  <p class="nr">Kennzahl 1</p>
+  <h3 id="k1">Boden und Fruchtfolge</h3>
+  <p class="zahl">130–200 <small>cm Wurzeltiefe</small></p>
+  <p class="zus">Weizen nach Hanf: +1.368 kg/ha im 1. Jahr</p>
+  <p class="txt">Hanf durchwurzelt den Boden tief und hinterlässt ihn als Vorfrucht für Weizen besser. Wurzelmasse 2,4–3,2 t/ha (Sorte Futura 75, Bologna); im 2. Jahr noch +155 kg/ha.</p>
+  <p class="quellen">Quellen: <a href="#q1">[1] Amaducci 2008</a>, <a href="#q2">[2] Gorchs 2017</a></p>
+  <p class="hinweis">* Die Mehrerträge stammen aus dem mediterranen Regenfeldbau in Katalonien, nicht aus Alfter.</p>
+</article>
+
+<article class="kenn" aria-labelledby="k2">
+  <p class="nr">Kennzahl 2</p>
+  <h3 id="k2">CO₂-Aufnahme je Hektar</h3>
+  <p class="zahl">9–15 <small>t CO₂/ha brutto</small></p>
+  <p class="zus">Netto nach Anbauemissionen ca. 2,46 t CO₂/ha</p>
+  <p class="txt">Ein Hektar nimmt in einer Saison 9 bis 15 Tonnen CO₂ in die Biomasse auf (Messbeispiel 14,8 t/ha); ob der Kohlenstoff bleibt, hängt von der Verwendung ab, etwa Hanfkalk statt Verrottung.</p>
+  <p class="quellen">Quellen: <a href="#q3">[3] EU-Kommission</a>, <a href="#q4">[4] Ismagilov 2024</a>, <a href="#q5">[5] Deng 2026</a></p>
+  <p class="hinweis">* Die große Zahl ist die Bruttoaufnahme, keine Klimagutschrift. Netto, nach Abzug von Düngung, Bodenbearbeitung und Transport, bleiben rund 2,46 t CO₂/ha pro Saison [5].</p>
+</article>
+
+<article class="kenn" aria-labelledby="k3">
+  <p class="nr">Kennzahl 3</p>
+  <h3 id="k3">Ertrag je Hektar</h3>
+  <p class="zahl">3,7–22,7 <small>t Stängel/ha</small></p>
+  <p class="zus">Samen 0,3–2,4 t/ha · Bastfaser 1,3–7,4 t/ha</p>
+  <p class="txt">Auf einem Hektar liefert Hanf Stängel, Faser und Samen. Die Mengen schwanken stark mit Sorte und Ort (14 Sorten an vier europäischen Orten); ältere Versuche nennen bis 20 t/ha Stängel.</p>
+  <p class="quellen">Quellen: <a href="#q6">[6] Struik 2000</a>, <a href="#q7">[7] Tang 2016</a></p>
+  <p class="hinweis">* Faser und Samen gleichzeitig sind ein Zielkonflikt: späte Sorten bringen mehr Stängel, frühe mehr Samen.</p>
+</article>
+
+<article class="kenn" aria-labelledby="k4">
+  <p class="nr">Kennzahl 4</p>
+  <h3 id="k4">Nährwerte der Samen</h3>
+  <p class="zahl">24,8 <small>% Protein</small></p>
+  <p class="zus">Öl 35,5 % · Omega-6 : Omega-3 ≈ 2,5 : 1</p>
+  <p class="txt">Die Samen sind eiweißreich und liefern essenzielle Fettsäuren in einem engen Verhältnis (üblich 2:1 bis 3:1) – als Teil der Ernährung, nicht als Heilmittel.</p>
+  <p class="quellen">Quellen: <a href="#q8">[8] Callaway 2004</a></p>
+  <p class="hinweis">* Werte für den ganzen Samen; geschälte Samen haben mehr Protein. Keine Aussage zu Krankheiten oder Heilung.</p>
+</article>
+
+<article class="kenn" aria-labelledby="k5">
+  <p class="nr">Kennzahl 5</p>
+  <h3 id="k5">Proteinstruktur Edestin (AlphaFold)</h3>
+  <p class="zahl">≈ 80 <small>% des Samenproteins</small></p>
+  <p class="zus">AF-A0A090CXP5-F1 · pLDDT 83,25</p>
+  <div class="meter" role="img" aria-label="pLDDT 83,25 von 100">
+    <div class="spur"><span class="fuell" style="width:83.25%"></span></div>
+    <div class="skala"><span>0</span><span>pLDDT 83,25 = gut modellierte Kette</span><span>100</span></div>
+  </div>
+  <p class="txt">Das Speicherprotein ist das 11S-Globulin Edestin (UniProt A0A090CXP5, 511 Aminosäuren). AlphaFold (Datenbank v6) modelliert die Kette mit guter Konfidenz; eine experimentelle PDB-Struktur fehlt.</p>
+  <p class="quellen">Quellen: <a href="#q9">[9] AlphaFold-DB</a>, <a href="#q10">[10] UniProt</a>, <a href="#q11">[11] Docimo 2014</a>, <a href="#q12">[12] Wang 2025</a>, <a href="#q13">[13] Patel 1994</a></p>
+  <p class="hinweis">* AlphaFold zeigt die einzelne Kette, nicht das native Hexamer. Eintrag TrEMBL, nicht Swiss-Prot. pLDDT 70–90 heißt gut, nicht atomar „sehr hoch“.</p>
+</article>
+
+<article class="kenn" aria-labelledby="k6">
+  <p class="nr">Kennzahl 6</p>
+  <h3 id="k6">Cadmium-Entzug (Phytoremediation)</h3>
+  <p class="zahl">126 <small>g Cd/ha</small></p>
+  <p class="zus">je Vegetationsperiode, höchste Gehalte in den Blättern</p>
+  <p class="txt">Hanf nimmt auf belasteten Böden Cadmium auf, aber nur wenig und in allen Pflanzenteilen. Die Fasern blieben im Versuch nutzbar.</p>
+  <p class="quellen">Quellen: <a href="#q14">[14] Linger 2002</a>, <a href="#q15">[15] Citterio 2003</a></p>
+  <p class="hinweis">* Kein Sanierungsversprechen. Fasern oder Samen von ungeprüften Flächen nicht als Kleidungs- oder Nahrungsrohstoff verwenden; ob der Boden der Kulisse belastet ist, ist unbekannt.</p>
+</article>
+
+</div>
+
+<section class="platte" aria-labelledby="wasser">
+  <h2 id="wasser">Zusatznutzen: Wasser und Erosion</h2>
+  <p>In der Planung sind über 50 Bäume als gefällt angenommen. Hanfstreifen quer zum Hang sollen Wasser im Hang halten und Oberflächenerosion bremsen.</p>
+  <div class="wasser">
+    <div>
+      <ul class="liste">
+        <li><strong>Boden zudecken:</strong> Faserhanf erreicht die volle Bodenbedeckung nach etwa 400–450 °C·d Wärmesumme [<a href="#q6">6</a>]; die EU nennt rund drei Wochen nach der Keimung [<a href="#q3">3</a>]. Eine Bedeckung von 30–50 % gilt meist als ausreichender Erosionsschutz [<a href="#q17">17</a>].</li>
+        <li><strong>Wasser halten:</strong> Nicht die Pflanze, sondern Boden und Mulch. Hanf verbraucht selbst 220–450 mm je Saison [<a href="#q16">16</a>]; Hanfschäben als Mulch nehmen im Labor das 3,8-Fache ihres Trockengewichts an Wasser auf [<a href="#q18">18</a>].</li>
+        <li><strong>Hanfstreifen 3 m × 346 m (rund 1.037 m²):</strong> Überschlag für einen Regen der Wiederkehrzeit 5 Jahre (DWD KOSTRA, Zelle 145101) [<a href="#q19">19</a>].</li>
+      </ul>
+      <p class="hinweis">* Allein reichen die Streifen nicht: Ein 5-jähriger Starkregen wird nur im Paket mit durchlässigem Weg, Wall mit Mulde und Regengarten am Ort gehalten (Planungsidee, noch nicht in den Plänen). Hanf ist einjährig und schützt nur in der Vegetationszeit; ein Ersatz der gefällten Bäume ist damit nicht belegt. Überschlag, kein Nachweis nach DWA-A 102 oder DWA-A 138.</p>
+    </div>
+    <div>
+      <h3 style="margin:.2rem 0;font-size:1.2rem;color:var(--bordeaux)">Überlauf aus dem Hügelsystem (m³)</h3>
+      <ul class="balken" aria-label="Überlauf ohne und mit Hanfstreifen">
+        <li><h4>Regen 60 Minuten</h4>
+          <div class="zeile"><span class="etikett">ohne Streifen</span><span class="bahn"><span class="b ohne" style="width:27.0%"></span></span><span class="wert">16,7 m³</span></div>
+          <div class="zeile"><span class="etikett">mit Hanfstreifen</span><span class="bahn"><span class="b mit" style="width:13.4%"></span></span><span class="wert">8,3 m³</span></div></li>
+        <li><h4>Regen 6 Stunden</h4>
+          <div class="zeile"><span class="etikett">ohne Streifen</span><span class="bahn"><span class="b ohne" style="width:100%"></span></span><span class="wert">61,8 m³</span></div>
+          <div class="zeile"><span class="etikett">mit Hanfstreifen</span><span class="bahn"><span class="b mit" style="width:75.6%"></span></span><span class="wert">46,7 m³</span></div></li>
+      </ul>
+      <p class="hinweis">* Basislastfall der Beilage „Wasser und Erosion“, Variante B wie geplant. Die Wirkung kommt vom Auffangen des Hangwassers im Streifen, nicht von einem besseren Abflusswert als Wald.</p>
+    </div>
+  </div>
+</section>
+
+<section class="platte" aria-labelledby="nutzung">
+  <h2 id="nutzung">Stängel und Blätter – Seil und Kleidung</h2>
+  <div class="nutzung">
+    <figure class="bild">
+      <svg viewBox="0 0 240 360" role="img" aria-labelledby="svgt svgd" xmlns="http://www.w3.org/2000/svg"><title id="svgt">Hanfpflanze, Schemazeichnung</title><desc id="svgd">Aufrechter Stängel mit zwei handförmigen Blättern und einer kleinen Blüte mit Harzkapseln an der Spitze.</desc><path d="M10,338 Q120,326 230,338" fill="none" stroke="#8a6a38" stroke-width="3"/><line x1="24" y1="340" x2="19" y2="352" stroke="#8a6a38" stroke-width="1.5"/><line x1="46" y1="340" x2="41" y2="352" stroke="#8a6a38" stroke-width="1.5"/><line x1="68" y1="340" x2="63" y2="352" stroke="#8a6a38" stroke-width="1.5"/><line x1="90" y1="340" x2="85" y2="352" stroke="#8a6a38" stroke-width="1.5"/><line x1="112" y1="340" x2="107" y2="352" stroke="#8a6a38" stroke-width="1.5"/><line x1="134" y1="340" x2="129" y2="352" stroke="#8a6a38" stroke-width="1.5"/><line x1="156" y1="340" x2="151" y2="352" stroke="#8a6a38" stroke-width="1.5"/><line x1="178" y1="340" x2="173" y2="352" stroke="#8a6a38" stroke-width="1.5"/><line x1="200" y1="340" x2="195" y2="352" stroke="#8a6a38" stroke-width="1.5"/><line x1="222" y1="340" x2="217" y2="352" stroke="#8a6a38" stroke-width="1.5"/><path d="M120,338 L120,356 M120,344 L106,356 M120,344 L134,356" stroke="#3d2a1c" stroke-width="2" fill="none"/><path d="M120,338 C118,280 122,220 120,120" fill="none" stroke="#3d2a1c" stroke-width="6" stroke-linecap="round"/><path d="M120,338 C118,280 122,220 120,120" fill="none" stroke="#b8902f" stroke-width="1.6" stroke-dasharray="2 7"/><g transform="translate(119,270) rotate(-62)"><g transform="rotate(-78)"><path d="M0,0 C5.9,-8.6 5.9,-24.1 0,-34.5 C-5.9,-24.1 -5.9,-8.6 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-31.1" stroke="#3d2a1c" stroke-width="0.8"/></g><g transform="rotate(-52)"><path d="M0,0 C7.8,-11.5 7.8,-32.2 0,-46.0 C-7.8,-32.2 -7.8,-11.5 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-41.4" stroke="#3d2a1c" stroke-width="0.8"/></g><g transform="rotate(-26)"><path d="M0,0 C9.8,-14.4 9.8,-40.2 0,-57.5 C-9.8,-40.2 -9.8,-14.4 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-51.7" stroke="#3d2a1c" stroke-width="0.8"/></g><g transform="rotate(0)"><path d="M0,0 C11.3,-16.7 11.3,-46.7 0,-66.7 C-11.3,-46.7 -11.3,-16.7 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-60.0" stroke="#3d2a1c" stroke-width="0.8"/></g><g transform="rotate(26)"><path d="M0,0 C9.8,-14.4 9.8,-40.2 0,-57.5 C-9.8,-40.2 -9.8,-14.4 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-51.7" stroke="#3d2a1c" stroke-width="0.8"/></g><g transform="rotate(52)"><path d="M0,0 C7.8,-11.5 7.8,-32.2 0,-46.0 C-7.8,-32.2 -7.8,-11.5 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-41.4" stroke="#3d2a1c" stroke-width="0.8"/></g><g transform="rotate(78)"><path d="M0,0 C5.9,-8.6 5.9,-24.1 0,-34.5 C-5.9,-24.1 -5.9,-8.6 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-31.1" stroke="#3d2a1c" stroke-width="0.8"/></g></g><g transform="translate(122,205) rotate(58)"><g transform="rotate(-78)"><path d="M0,0 C5.1,-7.5 5.1,-21.0 0,-30.0 C-5.1,-21.0 -5.1,-7.5 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-27.0" stroke="#3d2a1c" stroke-width="0.8"/></g><g transform="rotate(-52)"><path d="M0,0 C6.8,-10.0 6.8,-28.0 0,-40.0 C-6.8,-28.0 -6.8,-10.0 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-36.0" stroke="#3d2a1c" stroke-width="0.8"/></g><g transform="rotate(-26)"><path d="M0,0 C8.5,-12.5 8.5,-35.0 0,-50.0 C-8.5,-35.0 -8.5,-12.5 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-45.0" stroke="#3d2a1c" stroke-width="0.8"/></g><g transform="rotate(0)"><path d="M0,0 C9.9,-14.5 9.9,-40.6 0,-58.0 C-9.9,-40.6 -9.9,-14.5 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-52.2" stroke="#3d2a1c" stroke-width="0.8"/></g><g transform="rotate(26)"><path d="M0,0 C8.5,-12.5 8.5,-35.0 0,-50.0 C-8.5,-35.0 -8.5,-12.5 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-45.0" stroke="#3d2a1c" stroke-width="0.8"/></g><g transform="rotate(52)"><path d="M0,0 C6.8,-10.0 6.8,-28.0 0,-40.0 C-6.8,-28.0 -6.8,-10.0 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-36.0" stroke="#3d2a1c" stroke-width="0.8"/></g><g transform="rotate(78)"><path d="M0,0 C5.1,-7.5 5.1,-21.0 0,-30.0 C-5.1,-21.0 -5.1,-7.5 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-27.0" stroke="#3d2a1c" stroke-width="0.8"/></g></g><g transform="translate(120,150) rotate(-40)"><g transform="rotate(-78)"><path d="M0,0 C3.6,-5.2 3.6,-14.7 0,-21.0 C-3.6,-14.7 -3.6,-5.2 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-18.9" stroke="#3d2a1c" stroke-width="0.8"/></g><g transform="rotate(-52)"><path d="M0,0 C4.8,-7.0 4.8,-19.6 0,-28.0 C-4.8,-19.6 -4.8,-7.0 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-25.2" stroke="#3d2a1c" stroke-width="0.8"/></g><g transform="rotate(-26)"><path d="M0,0 C6.0,-8.8 6.0,-24.5 0,-35.0 C-6.0,-24.5 -6.0,-8.8 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-31.5" stroke="#3d2a1c" stroke-width="0.8"/></g><g transform="rotate(0)"><path d="M0,0 C6.9,-10.1 6.9,-28.4 0,-40.6 C-6.9,-28.4 -6.9,-10.1 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-36.5" stroke="#3d2a1c" stroke-width="0.8"/></g><g transform="rotate(26)"><path d="M0,0 C6.0,-8.8 6.0,-24.5 0,-35.0 C-6.0,-24.5 -6.0,-8.8 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-31.5" stroke="#3d2a1c" stroke-width="0.8"/></g><g transform="rotate(52)"><path d="M0,0 C4.8,-7.0 4.8,-19.6 0,-28.0 C-4.8,-19.6 -4.8,-7.0 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-25.2" stroke="#3d2a1c" stroke-width="0.8"/></g><g transform="rotate(78)"><path d="M0,0 C3.6,-5.2 3.6,-14.7 0,-21.0 C-3.6,-14.7 -3.6,-5.2 0,0 Z" fill="#dccaa8" stroke="#3d2a1c" stroke-width="1.2"/><line x1="0" y1="0" x2="0" y2="-18.9" stroke="#3d2a1c" stroke-width="0.8"/></g></g><g transform="translate(120,96)"><ellipse cx="-9" cy="10" rx="7" ry="16" transform="rotate(-18 -9 10)" fill="#c4a15a" stroke="#3d2a1c" stroke-width="1.2"/><ellipse cx="9" cy="10" rx="7" ry="16" transform="rotate(18 9 10)" fill="#c4a15a" stroke="#3d2a1c" stroke-width="1.2"/><ellipse cx="0" cy="0" rx="8" ry="20" transform="rotate(0 0 0)" fill="#c4a15a" stroke="#3d2a1c" stroke-width="1.2"/><ellipse cx="-7" cy="-12" rx="6" ry="14" transform="rotate(-12 -7 -12)" fill="#c4a15a" stroke="#3d2a1c" stroke-width="1.2"/><ellipse cx="7" cy="-12" rx="6" ry="14" transform="rotate(12 7 -12)" fill="#c4a15a" stroke="#3d2a1c" stroke-width="1.2"/><ellipse cx="0" cy="-24" rx="5" ry="12" transform="rotate(0 0 -24)" fill="#c4a15a" stroke="#3d2a1c" stroke-width="1.2"/><line x1="15.0" y1="13.8" x2="18.9" y2="16.9" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="18.9" cy="16.9" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="-13.0" y1="-31.6" x2="-15.9" y2="-35.7" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="-15.9" cy="-35.7" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="-1.7" y1="14.9" x2="-2.3" y2="19.8" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="-2.3" cy="19.8" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="-1.8" y1="-31.6" x2="-2.3" y2="-36.6" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="-2.3" cy="-36.6" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="-6.2" y1="22.7" x2="-7.8" y2="27.5" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="-7.8" cy="27.5" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="-16.1" y1="14.3" x2="-20.1" y2="17.3" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="-20.1" cy="17.3" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="9.0" y1="8.4" x2="12.7" y2="11.8" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="12.7" cy="11.8" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="11.5" y1="-16.3" x2="15.6" y2="-19.2" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="15.6" cy="-19.2" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="-1.3" y1="26.8" x2="-1.7" y2="31.8" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="-1.7" cy="31.8" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="-7.6" y1="-16.3" x2="-10.9" y2="-20.0" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="-10.9" cy="-20.0" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="-17.6" y1="-12.8" x2="-22.3" y2="-14.4" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="-22.3" cy="-14.4" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="9.4" y1="19.7" x2="11.9" y2="24.0" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="11.9" cy="24.0" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="9.9" y1="10.5" x2="13.5" y2="14.0" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="13.5" cy="14.0" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="10.3" y1="4.9" x2="14.7" y2="7.4" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="14.7" cy="7.4" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="14.7" y1="-7.1" x2="19.6" y2="-7.8" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="19.6" cy="-7.8" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="15.3" y1="-5.4" x2="20.3" y2="-5.7" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="20.3" cy="-5.7" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="-16.8" y1="-24.2" x2="-20.7" y2="-27.4" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="-20.7" cy="-27.4" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="-4.1" y1="-18.7" x2="-6.0" y2="-23.3" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="-6.0" cy="-23.3" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="-15.4" y1="-18.4" x2="-19.6" y2="-21.1" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="-19.6" cy="-21.1" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="4.3" y1="10.1" x2="6.4" y2="14.7" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="6.4" cy="14.7" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="11.6" y1="-21.4" x2="15.1" y2="-25.0" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="15.1" cy="-25.0" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="5.4" y1="17.8" x2="7.1" y2="22.5" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="7.1" cy="22.5" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="4.1" y1="26.1" x2="5.1" y2="31.0" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="5.1" cy="31.0" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="-10.5" y1="-4.0" x2="-15.5" y2="-4.1" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="-15.5" cy="-4.1" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="4.3" y1="-18.0" x2="6.3" y2="-22.6" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="6.3" cy="-22.6" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="-1.8" y1="9.8" x2="-2.8" y2="14.8" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="-2.8" cy="14.8" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="-0.6" y1="-19.9" x2="-0.9" y2="-24.9" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="-0.9" cy="-24.9" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="-10.2" y1="-6.5" x2="-15.1" y2="-7.3" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="-15.1" cy="-7.3" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="-18.7" y1="-0.5" x2="-23.7" y2="0.1" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="-23.7" cy="0.1" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/><line x1="-15.2" y1="-9.1" x2="-20.1" y2="-10.2" stroke="#3d2a1c" stroke-width="0.9"/><circle cx="-20.1" cy="-10.2" r="2.4" fill="#d4bc70" stroke="#3d2a1c" stroke-width="0.8"/></g></svg>
+      <figcaption>Schemazeichnung (Vektorgrafik): Stängel, Blatt, eine Blüte mit Harzkapseln.</figcaption>
+    </figure>
+    <div>
+      <ul class="liste">
+        <li><strong>Stängel:</strong> Die Bastfaser (1,3–7,4 t/ha, Kennzahl 3) wird seit Langem zu Seil und Garn gedreht und zu Kleidung gewebt. Die EU nennt Hanffaser „sehr ähnlich wie Leinen“ und einen nachhaltigen Rohstoff für die Textilindustrie [<a href="#q3">3</a>].</li>
+        <li><strong>Blätter und Reste:</strong> Laub, Schäben und Stoppeln gehen als Mulch und Kompostgut zurück in den Boden (Terra-Preta-Kreislauf des Hügels).</li>
+        <li><strong>Blüte:</strong> Gelegentlich zeigt das Bild eine Blüte mit Harzkapseln, den kleinen Drüsenhaaren der Pflanze. Sie stehen hier als Pflanzenmerkmal, nicht als Produkt.</li>
+      </ul>
+      <p class="hinweis">* Liturgisches Räuchern ist ein kulturgeschichtlicher Hinweis und keine Aufforderung, keine Anwendungs- oder Gesundheitsempfehlung und keine Rechtsberatung; die geltenden Gesetze (Cannabis- und Betäubungsmittelrecht, Nutzhanf nur als zugelassene Sorte mit Anzeige bei der BLE) bleiben zu beachten.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="platte" aria-labelledby="quellen">
+  <h2 id="quellen">Quellen</h2>
+  <ol class="q">
+    <li id="q1">Amaducci, S.; Zatta, A.; Raffanini, M.; Venturi, G. (2008): Characterisation of hemp roots under different growing conditions. Plant and Soil 313, 227–235. <a href="https://doi.org/10.1007/s11104-008-9695-0">doi:10.1007/s11104-008-9695-0</a></li>
+    <li id="q2">Gorchs, G.; Lloveras, J.; Serrano, L.; Cela, S. (2017): Hemp yields and its rotation effects on wheat under rainfed Mediterranean conditions. Agronomy Journal 109, 1551–1560. <a href="https://doi.org/10.2134/agronj2016.11.0676">doi:10.2134/agronj2016.11.0676</a></li>
+    <li id="q3">Europäische Kommission, GD Landwirtschaft: Hemp (9–15 t CO₂/ha und Saison; Bodenbedeckung nach drei Wochen; Textilverwendung). Politikseite, keine eigene Feldmessung. <a href="https://agriculture.ec.europa.eu/farming/crops/hemp_en">agriculture.ec.europa.eu/farming/crops/hemp_en</a> (Abruf 14.12.2026)</li>
+    <li id="q4">Ismagilov, R. R.; Rusakov, I. A. (2024): Hemp is an effective carbon-depositing crop. BIO Web of Conferences 108, 10001. <a href="https://doi.org/10.1051/bioconf/202410810001">doi:10.1051/bioconf/202410810001</a></li>
+    <li id="q5">Deng, N. et al. (2026): Unlocking the carbon sink potential of industrial hemp. Industrial Crops and Products 253, 124623. <a href="https://doi.org/10.1016/j.indcrop.2026.124623">doi:10.1016/j.indcrop.2026.124623</a> (brutto 9–24,75, netto rund 2,46 t CO₂/ha laut Kurztext)</li>
+    <li id="q6">Struik, P. C. et al. (2000): Agronomy of fibre hemp in Europe. Industrial Crops and Products 11, 107–118. <a href="https://doi.org/10.1016/S0926-6690(99)00048-5">doi:10.1016/S0926-6690(99)00048-5</a></li>
+    <li id="q7">Tang, K. et al. (2016): Comparing hemp cultivars for dual-purpose production under contrasting environments. Industrial Crops and Products 87, 33–44. <a href="https://doi.org/10.1016/j.indcrop.2016.04.026">doi:10.1016/j.indcrop.2016.04.026</a></li>
+    <li id="q8">Callaway, J. C. (2004): Hempseed as a nutritional resource: An overview. Euphytica 140, 65–72. <a href="https://doi.org/10.1007/s10681-004-4811-6">doi:10.1007/s10681-004-4811-6</a></li>
+    <li id="q9">AlphaFold Protein Structure Database, Modell AF-A0A090CXP5-F1, v6 (Jumper et al. 2021; Varadi et al. 2022), CC-BY 4.0; pLDDT 83,25 (Abfrage 07.12.2026). <a href="https://alphafold.ebi.ac.uk/entry/A0A090CXP5">alphafold.ebi.ac.uk/entry/A0A090CXP5</a></li>
+    <li id="q10">UniProt A0A090CXP5 (ede1D, 11S seed storage protein, TrEMBL). <a href="https://www.uniprot.org/uniprotkb/A0A090CXP5">uniprot.org/uniprotkb/A0A090CXP5</a></li>
+    <li id="q11">Docimo, T. et al. (2014): Molecular characterization of edestin gene family in Cannabis sativa L. Plant Physiology and Biochemistry 84, 142–148. <a href="https://doi.org/10.1016/j.plaphy.2014.09.011">doi:10.1016/j.plaphy.2014.09.011</a></li>
+    <li id="q12">Wang et al. (2025): Expression, purification, structural and functional characterization of recombinant 11S edestin in Escherichia coli. J. Agric. Food Chem. 73, 26232–26241 (etwa 80 % 11S-Edestin, 20 % 2S-Albumin). <a href="https://doi.org/10.1021/acs.jafc.5c06637">doi:10.1021/acs.jafc.5c06637</a></li>
+    <li id="q13">Patel, S.; Cudney, R.; McPherson, A. (1994): Crystallographic characterization and molecular symmetry of edestin, a legumin from hemp. J. Mol. Biol. 235, 361–363. <a href="https://doi.org/10.1016/s0022-2836(05)80040-3">doi:10.1016/s0022-2836(05)80040-3</a></li>
+    <li id="q14">Linger, P.; Müssig, J.; Fischer, H.; Kobert, J. (2002): Industrial hemp growing on heavy metal contaminated soil. Industrial Crops and Products 16, 33–42. <a href="https://doi.org/10.1016/S0926-6690(02)00005-5">doi:10.1016/S0926-6690(02)00005-5</a></li>
+    <li id="q15">Citterio, S. et al. (2003): Heavy metal tolerance and accumulation of Cd, Cr and Ni by Cannabis sativa L. Plant and Soil 256, 243–252. <a href="https://doi.org/10.1023/A:1026113905129">doi:10.1023/A:1026113905129</a></li>
+    <li id="q16">Gill, A. R.; Loveys, B. R.; Cavagnaro, T. R.; Burton, R. A. (2023): The potential of industrial hemp as an emerging drought resistant fibre crop. Plant and Soil. <a href="https://doi.org/10.1007/s11104-023-06219-9">doi:10.1007/s11104-023-06219-9</a></li>
+    <li id="q17">BMLEH: Nachhaltiger Schutz vor Wassererosion (Mulchbedeckung 30–50 %). <a href="https://www.bmleh.de/DE/themen/landwirtschaft/pflanzenbau/bodenschutz/bodenerosion-durch-wasser.html">bmleh.de, Bodenerosion durch Wasser</a> (Abruf 02.12.2026)</li>
+    <li id="q18">Laborel-Préneron, A.; Magniont, C.; Aubert, J.-E. (2018): Characterization of barley straw, hemp shiv and corn cob as resources for bioaggregate based building materials. Waste and Biomass Valorization 9, 1095–1112 (Hanfschäben 380 ± 11 % Wasseraufnahme nach 48 h, Labor). <a href="https://doi.org/10.1007/s12649-017-9895-z">doi:10.1007/s12649-017-9895-z</a></li>
+    <li id="q19">Planpaket „7-Gaben-Hügel / Rosarium-Hügelbeet“, Beilage „Wasser und Erosion“, Abschnitt 9b (Überschlag Starkregen T = 5 a; Eingaben: DWD KOSTRA-DWD-2020, Zelle 145101; Abflussbeiwerte nach DWA-M 153, Curve Numbers nach USDA TR-55). Intern, Stand 02.12.2026. Wassersystem nach DE10307771B4 (U. Rosenkranz).</li>
+  </ol>
+</section>
+
+<footer class="fuss">
+  <p class="hinweis">* Keine Ertrags-, Rendite- oder Klimagutschrift-Zusage. Gesundheit nur als Vorsorge über die Ernährung, keine Heilversprechen.</p>
+  <p>Farben: Sand, Gold und Bordeaux aus den ARCHY-Verläufen „Magnifica Humanitas“ (Sandmorgen, Bordeaux-Abend).</p>
+</footer>
+</div>
+</body>
+</html>

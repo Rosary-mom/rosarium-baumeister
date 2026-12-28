@@ -229,6 +229,8 @@ function buildCastle(b) {
   }
   const hanfLab = labelSprite('Hanfkultur am Burggraben', 'augenzwinkernd', true);
   hanfLab.scale.set(9.2, 2.45, 1); hanfLab.position.set(ox, 3.3, oz); feld.add(hanfLab);
+  // Klick auf das Hanffeld (auch auf sein Schild) öffnet das Hanf-Panel
+  feld.traverse((m) => { if (m.isMesh || m.isSprite) { m.userData.hanf = true; if (m.isSprite) pickables.push(m); } });
   g.add(feld);
 
   // Treffer-Fläche + Label
@@ -521,7 +523,11 @@ canvas.addEventListener('pointerup', (e) => {
   if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 5) return;
   const r = canvas.getBoundingClientRect(), ndc = new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
   const rc = new THREE.Raycaster(); rc.setFromCamera(ndc, camera);
-  const hit = rc.intersectObjects(pickables, false)[0];
+  const hits = rc.intersectObjects(pickables, false);
+  // Hanffeld hat Vorrang vor der unsichtbaren Treffer-Fläche der Burg (visible: false)
+  const hi = hits.findIndex((h) => h.object.userData.hanf);
+  if (hi >= 0 && hits.slice(0, hi).every((h) => h.object.material && h.object.material.visible === false)) { openHanf(); return; }
+  const hit = hits[0];
   select(hit ? hit.object.userData.cid : null);
 });
 canvas.addEventListener('pointermove', (e) => {
@@ -584,3 +590,20 @@ function frame() {
 frame();
 { const q = new URLSearchParams(location.search).get('burg'); if (q && byId[q]) setTimeout(() => select(q), 600); }
 window.__app = { select, setYear, errors, castles: castles.length, get frames() { return frames; }, ready: true };
+
+// ---------- Hanf-Panel (Weg 1: eigene Seite panel/hanf.html im Overlay) ----------
+const hanfOverlay = $('hanfOverlay'), hanfZu = $('hanfZu');
+let hanfVorher = null;
+function openHanf() {
+  if (!hanfOverlay.hidden) return;
+  hanfVorher = document.activeElement;
+  hanfOverlay.hidden = false; hanfZu.focus();
+}
+function closeHanf() {
+  if (hanfOverlay.hidden) return;
+  hanfOverlay.hidden = true;
+  if (hanfVorher && hanfVorher.focus) hanfVorher.focus();
+}
+hanfZu.onclick = closeHanf;
+hanfOverlay.addEventListener('click', (e) => { if (e.target === hanfOverlay) closeHanf(); });
+window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeHanf(); });
